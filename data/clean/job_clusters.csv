@@ -1,0 +1,4115 @@
+job_id,cluster,cluster_name
+2,2,SQL + BI/enterprise tools
+3,3,Python-first
+4,3,Python-first
+7,2,SQL + BI/enterprise tools
+8,0,Full technical stack
+11,1,Excel/reporting-focused
+16,0,Full technical stack
+17,1,Excel/reporting-focused
+18,0,Full technical stack
+19,3,Python-first
+22,1,Excel/reporting-focused
+23,3,Python-first
+25,0,Full technical stack
+26,2,SQL + BI/enterprise tools
+28,1,Excel/reporting-focused
+31,2,SQL + BI/enterprise tools
+33,1,Excel/reporting-focused
+34,2,SQL + BI/enterprise tools
+35,3,Python-first
+36,0,Full technical stack
+39,1,Excel/reporting-focused
+42,2,SQL + BI/enterprise tools
+45,1,Excel/reporting-focused
+49,1,Excel/reporting-focused
+51,2,SQL + BI/enterprise tools
+53,0,Full technical stack
+54,2,SQL + BI/enterprise tools
+57,2,SQL + BI/enterprise tools
+58,2,SQL + BI/enterprise tools
+60,1,Excel/reporting-focused
+61,2,SQL + BI/enterprise tools
+62,0,Full technical stack
+65,2,SQL + BI/enterprise tools
+67,3,Python-first
+69,2,SQL + BI/enterprise tools
+73,3,Python-first
+74,2,SQL + BI/enterprise tools
+75,1,Excel/reporting-focused
+76,2,SQL + BI/enterprise tools
+77,3,Python-first
+79,3,Python-first
+81,3,Python-first
+83,0,Full technical stack
+85,1,Excel/reporting-focused
+89,1,Excel/reporting-focused
+90,2,SQL + BI/enterprise tools
+91,1,Excel/reporting-focused
+93,3,Python-first
+96,1,Excel/reporting-focused
+98,3,Python-first
+99,3,Python-first
+100,3,Python-first
+104,1,Excel/reporting-focused
+105,0,Full technical stack
+109,2,SQL + BI/enterprise tools
+110,0,Full technical stack
+111,3,Python-first
+113,0,Full technical stack
+114,1,Excel/reporting-focused
+116,2,SQL + BI/enterprise tools
+118,2,SQL + BI/enterprise tools
+119,2,SQL + BI/enterprise tools
+120,0,Full technical stack
+121,1,Excel/reporting-focused
+122,0,Full technical stack
+125,0,Full technical stack
+127,1,Excel/reporting-focused
+128,1,Excel/reporting-focused
+131,1,Excel/reporting-focused
+133,2,SQL + BI/enterprise tools
+134,2,SQL + BI/enterprise tools
+137,2,SQL + BI/enterprise tools
+138,1,Excel/reporting-focused
+139,0,Full technical stack
+140,1,Excel/reporting-focused
+141,2,SQL + BI/enterprise tools
+142,1,Excel/reporting-focused
+144,1,Excel/reporting-focused
+149,1,Excel/reporting-focused
+152,2,SQL + BI/enterprise tools
+154,2,SQL + BI/enterprise tools
+155,1,Excel/reporting-focused
+156,3,Python-first
+158,0,Full technical stack
+159,2,SQL + BI/enterprise tools
+160,1,Excel/reporting-focused
+165,1,Excel/reporting-focused
+166,0,Full technical stack
+167,1,Excel/reporting-focused
+169,0,Full technical stack
+171,2,SQL + BI/enterprise tools
+175,2,SQL + BI/enterprise tools
+176,2,SQL + BI/enterprise tools
+177,1,Excel/reporting-focused
+178,2,SQL + BI/enterprise tools
+181,1,Excel/reporting-focused
+182,3,Python-first
+188,1,Excel/reporting-focused
+190,2,SQL + BI/enterprise tools
+191,0,Full technical stack
+192,0,Full technical stack
+193,2,SQL + BI/enterprise tools
+194,2,SQL + BI/enterprise tools
+196,3,Python-first
+198,0,Full technical stack
+201,3,Python-first
+204,2,SQL + BI/enterprise tools
+205,3,Python-first
+206,2,SQL + BI/enterprise tools
+208,0,Full technical stack
+210,3,Python-first
+212,3,Python-first
+215,2,SQL + BI/enterprise tools
+218,2,SQL + BI/enterprise tools
+221,0,Full technical stack
+223,2,SQL + BI/enterprise tools
+225,1,Excel/reporting-focused
+228,2,SQL + BI/enterprise tools
+231,0,Full technical stack
+232,2,SQL + BI/enterprise tools
+235,1,Excel/reporting-focused
+237,3,Python-first
+239,2,SQL + BI/enterprise tools
+240,0,Full technical stack
+244,3,Python-first
+245,1,Excel/reporting-focused
+246,3,Python-first
+248,2,SQL + BI/enterprise tools
+251,1,Excel/reporting-focused
+252,1,Excel/reporting-focused
+253,2,SQL + BI/enterprise tools
+254,2,SQL + BI/enterprise tools
+256,0,Full technical stack
+259,2,SQL + BI/enterprise tools
+261,1,Excel/reporting-focused
+262,0,Full technical stack
+263,0,Full technical stack
+264,2,SQL + BI/enterprise tools
+265,0,Full technical stack
+267,0,Full technical stack
+269,1,Excel/reporting-focused
+270,0,Full technical stack
+273,1,Excel/reporting-focused
+274,3,Python-first
+275,3,Python-first
+276,1,Excel/reporting-focused
+279,0,Full technical stack
+280,3,Python-first
+281,2,SQL + BI/enterprise tools
+282,2,SQL + BI/enterprise tools
+283,2,SQL + BI/enterprise tools
+284,3,Python-first
+285,0,Full technical stack
+286,2,SQL + BI/enterprise tools
+288,1,Excel/reporting-focused
+290,3,Python-first
+291,1,Excel/reporting-focused
+293,2,SQL + BI/enterprise tools
+295,3,Python-first
+296,1,Excel/reporting-focused
+299,1,Excel/reporting-focused
+301,1,Excel/reporting-focused
+303,2,SQL + BI/enterprise tools
+305,3,Python-first
+306,0,Full technical stack
+307,1,Excel/reporting-focused
+311,3,Python-first
+312,1,Excel/reporting-focused
+314,2,SQL + BI/enterprise tools
+315,1,Excel/reporting-focused
+316,1,Excel/reporting-focused
+320,1,Excel/reporting-focused
+321,1,Excel/reporting-focused
+322,0,Full technical stack
+323,2,SQL + BI/enterprise tools
+324,2,SQL + BI/enterprise tools
+326,0,Full technical stack
+327,3,Python-first
+328,0,Full technical stack
+329,0,Full technical stack
+331,0,Full technical stack
+333,0,Full technical stack
+334,1,Excel/reporting-focused
+335,2,SQL + BI/enterprise tools
+336,2,SQL + BI/enterprise tools
+337,3,Python-first
+340,1,Excel/reporting-focused
+342,3,Python-first
+343,0,Full technical stack
+344,0,Full technical stack
+346,2,SQL + BI/enterprise tools
+348,0,Full technical stack
+352,2,SQL + BI/enterprise tools
+356,2,SQL + BI/enterprise tools
+357,3,Python-first
+358,1,Excel/reporting-focused
+359,2,SQL + BI/enterprise tools
+360,3,Python-first
+364,3,Python-first
+366,1,Excel/reporting-focused
+368,0,Full technical stack
+371,1,Excel/reporting-focused
+373,0,Full technical stack
+374,1,Excel/reporting-focused
+375,1,Excel/reporting-focused
+379,2,SQL + BI/enterprise tools
+380,1,Excel/reporting-focused
+381,1,Excel/reporting-focused
+385,1,Excel/reporting-focused
+386,1,Excel/reporting-focused
+387,2,SQL + BI/enterprise tools
+389,1,Excel/reporting-focused
+390,1,Excel/reporting-focused
+391,2,SQL + BI/enterprise tools
+394,3,Python-first
+397,1,Excel/reporting-focused
+398,0,Full technical stack
+400,1,Excel/reporting-focused
+403,0,Full technical stack
+404,1,Excel/reporting-focused
+405,1,Excel/reporting-focused
+406,2,SQL + BI/enterprise tools
+407,2,SQL + BI/enterprise tools
+409,2,SQL + BI/enterprise tools
+411,2,SQL + BI/enterprise tools
+412,2,SQL + BI/enterprise tools
+413,1,Excel/reporting-focused
+414,2,SQL + BI/enterprise tools
+418,2,SQL + BI/enterprise tools
+419,0,Full technical stack
+422,2,SQL + BI/enterprise tools
+423,3,Python-first
+425,2,SQL + BI/enterprise tools
+426,0,Full technical stack
+427,2,SQL + BI/enterprise tools
+429,2,SQL + BI/enterprise tools
+430,2,SQL + BI/enterprise tools
+431,0,Full technical stack
+432,3,Python-first
+434,3,Python-first
+435,1,Excel/reporting-focused
+439,2,SQL + BI/enterprise tools
+440,0,Full technical stack
+445,3,Python-first
+446,0,Full technical stack
+449,3,Python-first
+451,3,Python-first
+454,2,SQL + BI/enterprise tools
+456,2,SQL + BI/enterprise tools
+457,3,Python-first
+458,1,Excel/reporting-focused
+459,3,Python-first
+460,2,SQL + BI/enterprise tools
+463,1,Excel/reporting-focused
+464,2,SQL + BI/enterprise tools
+465,1,Excel/reporting-focused
+468,2,SQL + BI/enterprise tools
+470,2,SQL + BI/enterprise tools
+471,1,Excel/reporting-focused
+474,1,Excel/reporting-focused
+475,1,Excel/reporting-focused
+476,2,SQL + BI/enterprise tools
+477,2,SQL + BI/enterprise tools
+478,1,Excel/reporting-focused
+479,1,Excel/reporting-focused
+481,1,Excel/reporting-focused
+484,2,SQL + BI/enterprise tools
+486,1,Excel/reporting-focused
+488,3,Python-first
+490,2,SQL + BI/enterprise tools
+491,1,Excel/reporting-focused
+492,3,Python-first
+493,2,SQL + BI/enterprise tools
+495,2,SQL + BI/enterprise tools
+496,1,Excel/reporting-focused
+497,0,Full technical stack
+498,0,Full technical stack
+499,0,Full technical stack
+501,3,Python-first
+502,0,Full technical stack
+504,0,Full technical stack
+505,1,Excel/reporting-focused
+506,2,SQL + BI/enterprise tools
+507,1,Excel/reporting-focused
+509,3,Python-first
+511,3,Python-first
+512,1,Excel/reporting-focused
+513,0,Full technical stack
+514,2,SQL + BI/enterprise tools
+515,1,Excel/reporting-focused
+516,3,Python-first
+517,0,Full technical stack
+519,3,Python-first
+520,0,Full technical stack
+521,0,Full technical stack
+523,2,SQL + BI/enterprise tools
+525,0,Full technical stack
+526,3,Python-first
+528,2,SQL + BI/enterprise tools
+529,3,Python-first
+530,1,Excel/reporting-focused
+531,0,Full technical stack
+532,2,SQL + BI/enterprise tools
+534,2,SQL + BI/enterprise tools
+535,0,Full technical stack
+536,2,SQL + BI/enterprise tools
+537,0,Full technical stack
+541,3,Python-first
+542,0,Full technical stack
+545,2,SQL + BI/enterprise tools
+546,0,Full technical stack
+547,0,Full technical stack
+548,1,Excel/reporting-focused
+549,0,Full technical stack
+552,1,Excel/reporting-focused
+554,2,SQL + BI/enterprise tools
+555,1,Excel/reporting-focused
+556,2,SQL + BI/enterprise tools
+557,1,Excel/reporting-focused
+558,0,Full technical stack
+559,0,Full technical stack
+560,1,Excel/reporting-focused
+561,2,SQL + BI/enterprise tools
+562,3,Python-first
+564,2,SQL + BI/enterprise tools
+565,1,Excel/reporting-focused
+572,0,Full technical stack
+573,1,Excel/reporting-focused
+576,3,Python-first
+577,2,SQL + BI/enterprise tools
+579,1,Excel/reporting-focused
+581,0,Full technical stack
+582,3,Python-first
+583,2,SQL + BI/enterprise tools
+584,0,Full technical stack
+585,1,Excel/reporting-focused
+586,3,Python-first
+587,0,Full technical stack
+588,3,Python-first
+589,1,Excel/reporting-focused
+590,2,SQL + BI/enterprise tools
+591,1,Excel/reporting-focused
+592,3,Python-first
+595,2,SQL + BI/enterprise tools
+597,2,SQL + BI/enterprise tools
+598,3,Python-first
+600,0,Full technical stack
+601,0,Full technical stack
+603,3,Python-first
+604,2,SQL + BI/enterprise tools
+605,2,SQL + BI/enterprise tools
+607,0,Full technical stack
+609,0,Full technical stack
+610,3,Python-first
+611,1,Excel/reporting-focused
+612,1,Excel/reporting-focused
+613,0,Full technical stack
+615,0,Full technical stack
+618,2,SQL + BI/enterprise tools
+619,1,Excel/reporting-focused
+620,0,Full technical stack
+622,1,Excel/reporting-focused
+626,2,SQL + BI/enterprise tools
+627,2,SQL + BI/enterprise tools
+629,3,Python-first
+631,3,Python-first
+632,1,Excel/reporting-focused
+633,2,SQL + BI/enterprise tools
+634,2,SQL + BI/enterprise tools
+635,2,SQL + BI/enterprise tools
+639,0,Full technical stack
+640,2,SQL + BI/enterprise tools
+641,3,Python-first
+643,3,Python-first
+644,1,Excel/reporting-focused
+646,0,Full technical stack
+647,3,Python-first
+648,2,SQL + BI/enterprise tools
+650,1,Excel/reporting-focused
+657,3,Python-first
+659,2,SQL + BI/enterprise tools
+660,3,Python-first
+661,0,Full technical stack
+662,2,SQL + BI/enterprise tools
+663,0,Full technical stack
+664,1,Excel/reporting-focused
+665,1,Excel/reporting-focused
+667,3,Python-first
+671,0,Full technical stack
+672,2,SQL + BI/enterprise tools
+674,3,Python-first
+677,1,Excel/reporting-focused
+679,3,Python-first
+681,2,SQL + BI/enterprise tools
+682,1,Excel/reporting-focused
+684,0,Full technical stack
+685,1,Excel/reporting-focused
+686,0,Full technical stack
+687,0,Full technical stack
+689,0,Full technical stack
+690,2,SQL + BI/enterprise tools
+692,3,Python-first
+693,3,Python-first
+694,0,Full technical stack
+696,3,Python-first
+697,0,Full technical stack
+698,2,SQL + BI/enterprise tools
+701,2,SQL + BI/enterprise tools
+702,2,SQL + BI/enterprise tools
+703,0,Full technical stack
+705,2,SQL + BI/enterprise tools
+709,3,Python-first
+710,0,Full technical stack
+711,1,Excel/reporting-focused
+712,1,Excel/reporting-focused
+713,1,Excel/reporting-focused
+714,0,Full technical stack
+715,1,Excel/reporting-focused
+718,1,Excel/reporting-focused
+719,0,Full technical stack
+720,0,Full technical stack
+721,1,Excel/reporting-focused
+722,0,Full technical stack
+724,3,Python-first
+727,0,Full technical stack
+728,1,Excel/reporting-focused
+729,2,SQL + BI/enterprise tools
+730,0,Full technical stack
+731,2,SQL + BI/enterprise tools
+733,2,SQL + BI/enterprise tools
+734,3,Python-first
+736,0,Full technical stack
+741,1,Excel/reporting-focused
+742,1,Excel/reporting-focused
+743,0,Full technical stack
+745,3,Python-first
+746,1,Excel/reporting-focused
+748,1,Excel/reporting-focused
+749,1,Excel/reporting-focused
+751,1,Excel/reporting-focused
+752,2,SQL + BI/enterprise tools
+753,0,Full technical stack
+755,0,Full technical stack
+756,3,Python-first
+757,3,Python-first
+758,2,SQL + BI/enterprise tools
+759,2,SQL + BI/enterprise tools
+760,2,SQL + BI/enterprise tools
+761,2,SQL + BI/enterprise tools
+764,0,Full technical stack
+766,1,Excel/reporting-focused
+768,1,Excel/reporting-focused
+769,3,Python-first
+771,1,Excel/reporting-focused
+772,1,Excel/reporting-focused
+773,0,Full technical stack
+774,2,SQL + BI/enterprise tools
+776,1,Excel/reporting-focused
+777,0,Full technical stack
+778,1,Excel/reporting-focused
+779,3,Python-first
+781,2,SQL + BI/enterprise tools
+782,2,SQL + BI/enterprise tools
+783,1,Excel/reporting-focused
+784,3,Python-first
+785,3,Python-first
+786,2,SQL + BI/enterprise tools
+788,2,SQL + BI/enterprise tools
+791,2,SQL + BI/enterprise tools
+792,2,SQL + BI/enterprise tools
+795,1,Excel/reporting-focused
+796,1,Excel/reporting-focused
+798,2,SQL + BI/enterprise tools
+799,3,Python-first
+800,1,Excel/reporting-focused
+803,0,Full technical stack
+804,0,Full technical stack
+809,2,SQL + BI/enterprise tools
+814,2,SQL + BI/enterprise tools
+817,2,SQL + BI/enterprise tools
+818,2,SQL + BI/enterprise tools
+819,2,SQL + BI/enterprise tools
+821,3,Python-first
+823,2,SQL + BI/enterprise tools
+825,2,SQL + BI/enterprise tools
+826,3,Python-first
+827,0,Full technical stack
+828,2,SQL + BI/enterprise tools
+831,3,Python-first
+832,2,SQL + BI/enterprise tools
+833,0,Full technical stack
+834,0,Full technical stack
+835,0,Full technical stack
+836,3,Python-first
+839,0,Full technical stack
+840,2,SQL + BI/enterprise tools
+841,2,SQL + BI/enterprise tools
+842,1,Excel/reporting-focused
+843,0,Full technical stack
+847,0,Full technical stack
+848,3,Python-first
+849,2,SQL + BI/enterprise tools
+852,1,Excel/reporting-focused
+853,2,SQL + BI/enterprise tools
+854,2,SQL + BI/enterprise tools
+856,0,Full technical stack
+857,0,Full technical stack
+859,1,Excel/reporting-focused
+860,2,SQL + BI/enterprise tools
+861,3,Python-first
+862,0,Full technical stack
+864,0,Full technical stack
+867,2,SQL + BI/enterprise tools
+870,1,Excel/reporting-focused
+871,2,SQL + BI/enterprise tools
+872,0,Full technical stack
+873,3,Python-first
+876,3,Python-first
+877,0,Full technical stack
+883,1,Excel/reporting-focused
+886,1,Excel/reporting-focused
+887,2,SQL + BI/enterprise tools
+888,0,Full technical stack
+889,3,Python-first
+890,2,SQL + BI/enterprise tools
+892,2,SQL + BI/enterprise tools
+894,0,Full technical stack
+895,0,Full technical stack
+896,1,Excel/reporting-focused
+901,3,Python-first
+903,2,SQL + BI/enterprise tools
+905,0,Full technical stack
+907,2,SQL + BI/enterprise tools
+908,2,SQL + BI/enterprise tools
+909,3,Python-first
+912,1,Excel/reporting-focused
+913,0,Full technical stack
+914,0,Full technical stack
+916,1,Excel/reporting-focused
+917,2,SQL + BI/enterprise tools
+921,3,Python-first
+925,2,SQL + BI/enterprise tools
+926,2,SQL + BI/enterprise tools
+927,1,Excel/reporting-focused
+928,2,SQL + BI/enterprise tools
+930,0,Full technical stack
+931,2,SQL + BI/enterprise tools
+932,1,Excel/reporting-focused
+934,1,Excel/reporting-focused
+935,2,SQL + BI/enterprise tools
+938,1,Excel/reporting-focused
+939,0,Full technical stack
+941,3,Python-first
+943,1,Excel/reporting-focused
+947,2,SQL + BI/enterprise tools
+949,3,Python-first
+952,1,Excel/reporting-focused
+953,3,Python-first
+954,3,Python-first
+955,0,Full technical stack
+956,0,Full technical stack
+958,1,Excel/reporting-focused
+959,2,SQL + BI/enterprise tools
+961,1,Excel/reporting-focused
+965,0,Full technical stack
+966,1,Excel/reporting-focused
+967,0,Full technical stack
+969,0,Full technical stack
+970,3,Python-first
+973,3,Python-first
+975,2,SQL + BI/enterprise tools
+978,3,Python-first
+979,3,Python-first
+980,1,Excel/reporting-focused
+981,1,Excel/reporting-focused
+982,2,SQL + BI/enterprise tools
+983,1,Excel/reporting-focused
+984,0,Full technical stack
+987,0,Full technical stack
+988,1,Excel/reporting-focused
+991,1,Excel/reporting-focused
+992,1,Excel/reporting-focused
+995,2,SQL + BI/enterprise tools
+996,3,Python-first
+997,3,Python-first
+998,1,Excel/reporting-focused
+999,1,Excel/reporting-focused
+1000,0,Full technical stack
+1001,2,SQL + BI/enterprise tools
+1004,3,Python-first
+1006,3,Python-first
+1008,3,Python-first
+1009,1,Excel/reporting-focused
+1010,1,Excel/reporting-focused
+1012,2,SQL + BI/enterprise tools
+1013,1,Excel/reporting-focused
+1014,3,Python-first
+1016,3,Python-first
+1019,1,Excel/reporting-focused
+1020,3,Python-first
+1022,2,SQL + BI/enterprise tools
+1023,3,Python-first
+1025,0,Full technical stack
+1026,0,Full technical stack
+1027,1,Excel/reporting-focused
+1028,2,SQL + BI/enterprise tools
+1031,3,Python-first
+1032,2,SQL + BI/enterprise tools
+1033,2,SQL + BI/enterprise tools
+1034,2,SQL + BI/enterprise tools
+1035,0,Full technical stack
+1039,2,SQL + BI/enterprise tools
+1042,1,Excel/reporting-focused
+1044,2,SQL + BI/enterprise tools
+1046,2,SQL + BI/enterprise tools
+1047,1,Excel/reporting-focused
+1051,2,SQL + BI/enterprise tools
+1052,3,Python-first
+1053,1,Excel/reporting-focused
+1054,2,SQL + BI/enterprise tools
+1055,1,Excel/reporting-focused
+1056,1,Excel/reporting-focused
+1059,1,Excel/reporting-focused
+1060,2,SQL + BI/enterprise tools
+1062,3,Python-first
+1063,1,Excel/reporting-focused
+1065,1,Excel/reporting-focused
+1066,3,Python-first
+1067,3,Python-first
+1069,2,SQL + BI/enterprise tools
+1071,2,SQL + BI/enterprise tools
+1072,2,SQL + BI/enterprise tools
+1075,1,Excel/reporting-focused
+1076,2,SQL + BI/enterprise tools
+1077,1,Excel/reporting-focused
+1078,0,Full technical stack
+1079,2,SQL + BI/enterprise tools
+1080,1,Excel/reporting-focused
+1081,3,Python-first
+1082,3,Python-first
+1083,2,SQL + BI/enterprise tools
+1084,2,SQL + BI/enterprise tools
+1085,3,Python-first
+1089,0,Full technical stack
+1090,3,Python-first
+1093,0,Full technical stack
+1094,1,Excel/reporting-focused
+1095,3,Python-first
+1096,0,Full technical stack
+1102,0,Full technical stack
+1104,0,Full technical stack
+1105,1,Excel/reporting-focused
+1107,2,SQL + BI/enterprise tools
+1108,2,SQL + BI/enterprise tools
+1109,1,Excel/reporting-focused
+1110,3,Python-first
+1111,2,SQL + BI/enterprise tools
+1113,1,Excel/reporting-focused
+1114,2,SQL + BI/enterprise tools
+1115,0,Full technical stack
+1120,2,SQL + BI/enterprise tools
+1121,0,Full technical stack
+1122,1,Excel/reporting-focused
+1123,3,Python-first
+1126,1,Excel/reporting-focused
+1129,1,Excel/reporting-focused
+1130,1,Excel/reporting-focused
+1135,0,Full technical stack
+1137,1,Excel/reporting-focused
+1140,2,SQL + BI/enterprise tools
+1141,0,Full technical stack
+1142,0,Full technical stack
+1143,1,Excel/reporting-focused
+1144,1,Excel/reporting-focused
+1146,0,Full technical stack
+1147,3,Python-first
+1148,2,SQL + BI/enterprise tools
+1150,3,Python-first
+1151,0,Full technical stack
+1152,2,SQL + BI/enterprise tools
+1156,1,Excel/reporting-focused
+1157,1,Excel/reporting-focused
+1158,0,Full technical stack
+1159,3,Python-first
+1161,2,SQL + BI/enterprise tools
+1162,2,SQL + BI/enterprise tools
+1164,2,SQL + BI/enterprise tools
+1167,1,Excel/reporting-focused
+1171,2,SQL + BI/enterprise tools
+1172,0,Full technical stack
+1173,1,Excel/reporting-focused
+1176,3,Python-first
+1178,0,Full technical stack
+1179,2,SQL + BI/enterprise tools
+1180,0,Full technical stack
+1182,0,Full technical stack
+1185,1,Excel/reporting-focused
+1186,1,Excel/reporting-focused
+1190,1,Excel/reporting-focused
+1191,2,SQL + BI/enterprise tools
+1192,1,Excel/reporting-focused
+1195,1,Excel/reporting-focused
+1197,1,Excel/reporting-focused
+1198,3,Python-first
+1199,0,Full technical stack
+1200,2,SQL + BI/enterprise tools
+1202,0,Full technical stack
+1203,1,Excel/reporting-focused
+1204,2,SQL + BI/enterprise tools
+1205,3,Python-first
+1207,3,Python-first
+1208,2,SQL + BI/enterprise tools
+1211,1,Excel/reporting-focused
+1213,2,SQL + BI/enterprise tools
+1214,2,SQL + BI/enterprise tools
+1216,0,Full technical stack
+1218,0,Full technical stack
+1219,2,SQL + BI/enterprise tools
+1220,2,SQL + BI/enterprise tools
+1221,3,Python-first
+1223,0,Full technical stack
+1226,0,Full technical stack
+1227,0,Full technical stack
+1228,2,SQL + BI/enterprise tools
+1231,3,Python-first
+1233,2,SQL + BI/enterprise tools
+1234,3,Python-first
+1235,2,SQL + BI/enterprise tools
+1238,0,Full technical stack
+1241,1,Excel/reporting-focused
+1242,1,Excel/reporting-focused
+1243,2,SQL + BI/enterprise tools
+1245,1,Excel/reporting-focused
+1246,2,SQL + BI/enterprise tools
+1247,3,Python-first
+1248,3,Python-first
+1250,2,SQL + BI/enterprise tools
+1252,3,Python-first
+1253,2,SQL + BI/enterprise tools
+1255,3,Python-first
+1256,0,Full technical stack
+1259,3,Python-first
+1260,3,Python-first
+1261,1,Excel/reporting-focused
+1266,1,Excel/reporting-focused
+1267,1,Excel/reporting-focused
+1269,1,Excel/reporting-focused
+1273,0,Full technical stack
+1274,3,Python-first
+1277,2,SQL + BI/enterprise tools
+1278,2,SQL + BI/enterprise tools
+1280,1,Excel/reporting-focused
+1281,3,Python-first
+1282,0,Full technical stack
+1283,2,SQL + BI/enterprise tools
+1284,0,Full technical stack
+1285,2,SQL + BI/enterprise tools
+1286,0,Full technical stack
+1287,3,Python-first
+1289,0,Full technical stack
+1291,1,Excel/reporting-focused
+1293,3,Python-first
+1294,1,Excel/reporting-focused
+1295,2,SQL + BI/enterprise tools
+1301,0,Full technical stack
+1304,0,Full technical stack
+1305,2,SQL + BI/enterprise tools
+1307,3,Python-first
+1308,1,Excel/reporting-focused
+1309,2,SQL + BI/enterprise tools
+1310,3,Python-first
+1311,1,Excel/reporting-focused
+1312,1,Excel/reporting-focused
+1315,2,SQL + BI/enterprise tools
+1318,3,Python-first
+1319,2,SQL + BI/enterprise tools
+1320,3,Python-first
+1321,0,Full technical stack
+1322,2,SQL + BI/enterprise tools
+1323,2,SQL + BI/enterprise tools
+1324,1,Excel/reporting-focused
+1325,0,Full technical stack
+1329,1,Excel/reporting-focused
+1330,2,SQL + BI/enterprise tools
+1331,1,Excel/reporting-focused
+1332,2,SQL + BI/enterprise tools
+1333,1,Excel/reporting-focused
+1339,0,Full technical stack
+1340,1,Excel/reporting-focused
+1341,3,Python-first
+1342,0,Full technical stack
+1343,2,SQL + BI/enterprise tools
+1344,1,Excel/reporting-focused
+1349,3,Python-first
+1351,2,SQL + BI/enterprise tools
+1352,3,Python-first
+1353,3,Python-first
+1357,1,Excel/reporting-focused
+1361,1,Excel/reporting-focused
+1364,2,SQL + BI/enterprise tools
+1365,0,Full technical stack
+1366,1,Excel/reporting-focused
+1368,3,Python-first
+1369,1,Excel/reporting-focused
+1371,2,SQL + BI/enterprise tools
+1372,3,Python-first
+1373,0,Full technical stack
+1379,2,SQL + BI/enterprise tools
+1383,1,Excel/reporting-focused
+1385,3,Python-first
+1386,2,SQL + BI/enterprise tools
+1387,1,Excel/reporting-focused
+1388,2,SQL + BI/enterprise tools
+1389,3,Python-first
+1391,0,Full technical stack
+1392,1,Excel/reporting-focused
+1393,0,Full technical stack
+1394,3,Python-first
+1395,3,Python-first
+1398,2,SQL + BI/enterprise tools
+1399,3,Python-first
+1400,3,Python-first
+1401,1,Excel/reporting-focused
+1402,2,SQL + BI/enterprise tools
+1403,1,Excel/reporting-focused
+1405,2,SQL + BI/enterprise tools
+1406,1,Excel/reporting-focused
+1408,2,SQL + BI/enterprise tools
+1410,0,Full technical stack
+1411,0,Full technical stack
+1412,1,Excel/reporting-focused
+1413,0,Full technical stack
+1416,1,Excel/reporting-focused
+1417,1,Excel/reporting-focused
+1418,2,SQL + BI/enterprise tools
+1419,0,Full technical stack
+1421,1,Excel/reporting-focused
+1422,3,Python-first
+1423,1,Excel/reporting-focused
+1428,1,Excel/reporting-focused
+1430,1,Excel/reporting-focused
+1431,1,Excel/reporting-focused
+1432,1,Excel/reporting-focused
+1433,0,Full technical stack
+1434,0,Full technical stack
+1435,0,Full technical stack
+1436,0,Full technical stack
+1437,2,SQL + BI/enterprise tools
+1442,3,Python-first
+1445,2,SQL + BI/enterprise tools
+1447,0,Full technical stack
+1448,3,Python-first
+1449,2,SQL + BI/enterprise tools
+1453,1,Excel/reporting-focused
+1455,2,SQL + BI/enterprise tools
+1456,0,Full technical stack
+1457,2,SQL + BI/enterprise tools
+1458,2,SQL + BI/enterprise tools
+1460,3,Python-first
+1461,3,Python-first
+1462,2,SQL + BI/enterprise tools
+1463,2,SQL + BI/enterprise tools
+1464,3,Python-first
+1466,1,Excel/reporting-focused
+1468,2,SQL + BI/enterprise tools
+1470,0,Full technical stack
+1471,0,Full technical stack
+1472,3,Python-first
+1473,1,Excel/reporting-focused
+1474,0,Full technical stack
+1476,0,Full technical stack
+1477,2,SQL + BI/enterprise tools
+1478,3,Python-first
+1480,0,Full technical stack
+1481,3,Python-first
+1484,2,SQL + BI/enterprise tools
+1485,1,Excel/reporting-focused
+1486,1,Excel/reporting-focused
+1488,2,SQL + BI/enterprise tools
+1494,2,SQL + BI/enterprise tools
+1495,3,Python-first
+1496,0,Full technical stack
+1499,1,Excel/reporting-focused
+1500,0,Full technical stack
+1501,1,Excel/reporting-focused
+1502,2,SQL + BI/enterprise tools
+1504,0,Full technical stack
+1505,0,Full technical stack
+1506,2,SQL + BI/enterprise tools
+1507,1,Excel/reporting-focused
+1508,2,SQL + BI/enterprise tools
+1509,2,SQL + BI/enterprise tools
+1510,1,Excel/reporting-focused
+1511,0,Full technical stack
+1513,1,Excel/reporting-focused
+1515,1,Excel/reporting-focused
+1516,2,SQL + BI/enterprise tools
+1517,1,Excel/reporting-focused
+1518,3,Python-first
+1521,3,Python-first
+1525,1,Excel/reporting-focused
+1529,3,Python-first
+1530,3,Python-first
+1532,2,SQL + BI/enterprise tools
+1534,0,Full technical stack
+1535,1,Excel/reporting-focused
+1536,0,Full technical stack
+1537,1,Excel/reporting-focused
+1538,0,Full technical stack
+1540,3,Python-first
+1544,3,Python-first
+1545,0,Full technical stack
+1547,2,SQL + BI/enterprise tools
+1548,1,Excel/reporting-focused
+1549,2,SQL + BI/enterprise tools
+1550,3,Python-first
+1552,3,Python-first
+1555,2,SQL + BI/enterprise tools
+1558,0,Full technical stack
+1563,3,Python-first
+1565,3,Python-first
+1566,0,Full technical stack
+1567,1,Excel/reporting-focused
+1568,1,Excel/reporting-focused
+1569,1,Excel/reporting-focused
+1570,3,Python-first
+1571,2,SQL + BI/enterprise tools
+1573,2,SQL + BI/enterprise tools
+1575,1,Excel/reporting-focused
+1580,3,Python-first
+1581,1,Excel/reporting-focused
+1582,2,SQL + BI/enterprise tools
+1583,3,Python-first
+1584,2,SQL + BI/enterprise tools
+1586,1,Excel/reporting-focused
+1587,1,Excel/reporting-focused
+1588,3,Python-first
+1589,2,SQL + BI/enterprise tools
+1590,3,Python-first
+1593,1,Excel/reporting-focused
+1594,2,SQL + BI/enterprise tools
+1596,1,Excel/reporting-focused
+1602,3,Python-first
+1603,3,Python-first
+1604,1,Excel/reporting-focused
+1605,2,SQL + BI/enterprise tools
+1606,1,Excel/reporting-focused
+1610,3,Python-first
+1613,0,Full technical stack
+1614,2,SQL + BI/enterprise tools
+1615,3,Python-first
+1616,2,SQL + BI/enterprise tools
+1617,1,Excel/reporting-focused
+1620,1,Excel/reporting-focused
+1621,3,Python-first
+1622,2,SQL + BI/enterprise tools
+1625,1,Excel/reporting-focused
+1626,2,SQL + BI/enterprise tools
+1627,0,Full technical stack
+1629,3,Python-first
+1631,3,Python-first
+1633,0,Full technical stack
+1634,3,Python-first
+1635,1,Excel/reporting-focused
+1637,2,SQL + BI/enterprise tools
+1638,3,Python-first
+1640,1,Excel/reporting-focused
+1641,0,Full technical stack
+1642,1,Excel/reporting-focused
+1645,2,SQL + BI/enterprise tools
+1646,1,Excel/reporting-focused
+1649,3,Python-first
+1650,0,Full technical stack
+1651,1,Excel/reporting-focused
+1653,1,Excel/reporting-focused
+1655,3,Python-first
+1658,1,Excel/reporting-focused
+1659,2,SQL + BI/enterprise tools
+1661,1,Excel/reporting-focused
+1663,2,SQL + BI/enterprise tools
+1664,2,SQL + BI/enterprise tools
+1665,1,Excel/reporting-focused
+1666,0,Full technical stack
+1667,1,Excel/reporting-focused
+1670,0,Full technical stack
+1672,0,Full technical stack
+1674,0,Full technical stack
+1677,3,Python-first
+1678,3,Python-first
+1679,0,Full technical stack
+1680,3,Python-first
+1683,2,SQL + BI/enterprise tools
+1684,1,Excel/reporting-focused
+1685,0,Full technical stack
+1686,0,Full technical stack
+1687,0,Full technical stack
+1688,0,Full technical stack
+1690,1,Excel/reporting-focused
+1691,2,SQL + BI/enterprise tools
+1693,1,Excel/reporting-focused
+1694,2,SQL + BI/enterprise tools
+1695,3,Python-first
+1697,2,SQL + BI/enterprise tools
+1699,0,Full technical stack
+1701,3,Python-first
+1702,1,Excel/reporting-focused
+1705,2,SQL + BI/enterprise tools
+1706,2,SQL + BI/enterprise tools
+1707,0,Full technical stack
+1713,1,Excel/reporting-focused
+1715,2,SQL + BI/enterprise tools
+1717,3,Python-first
+1718,3,Python-first
+1719,2,SQL + BI/enterprise tools
+1720,3,Python-first
+1722,3,Python-first
+1724,1,Excel/reporting-focused
+1725,2,SQL + BI/enterprise tools
+1726,1,Excel/reporting-focused
+1727,0,Full technical stack
+1731,1,Excel/reporting-focused
+1733,2,SQL + BI/enterprise tools
+1734,0,Full technical stack
+1736,1,Excel/reporting-focused
+1738,0,Full technical stack
+1739,0,Full technical stack
+1741,0,Full technical stack
+1742,1,Excel/reporting-focused
+1748,1,Excel/reporting-focused
+1749,2,SQL + BI/enterprise tools
+1750,1,Excel/reporting-focused
+1752,1,Excel/reporting-focused
+1755,1,Excel/reporting-focused
+1756,2,SQL + BI/enterprise tools
+1757,3,Python-first
+1758,2,SQL + BI/enterprise tools
+1760,1,Excel/reporting-focused
+1762,2,SQL + BI/enterprise tools
+1764,1,Excel/reporting-focused
+1765,3,Python-first
+1766,1,Excel/reporting-focused
+1767,3,Python-first
+1769,2,SQL + BI/enterprise tools
+1773,0,Full technical stack
+1774,3,Python-first
+1775,3,Python-first
+1776,1,Excel/reporting-focused
+1778,1,Excel/reporting-focused
+1779,2,SQL + BI/enterprise tools
+1781,3,Python-first
+1782,1,Excel/reporting-focused
+1785,3,Python-first
+1788,2,SQL + BI/enterprise tools
+1789,2,SQL + BI/enterprise tools
+1791,0,Full technical stack
+1792,1,Excel/reporting-focused
+1795,2,SQL + BI/enterprise tools
+1796,2,SQL + BI/enterprise tools
+1797,0,Full technical stack
+1798,1,Excel/reporting-focused
+1799,2,SQL + BI/enterprise tools
+1802,3,Python-first
+1803,3,Python-first
+1804,3,Python-first
+1805,0,Full technical stack
+1806,1,Excel/reporting-focused
+1807,1,Excel/reporting-focused
+1808,0,Full technical stack
+1810,3,Python-first
+1811,2,SQL + BI/enterprise tools
+1812,1,Excel/reporting-focused
+1814,1,Excel/reporting-focused
+1818,2,SQL + BI/enterprise tools
+1820,0,Full technical stack
+1823,0,Full technical stack
+1824,3,Python-first
+1825,0,Full technical stack
+1826,1,Excel/reporting-focused
+1827,1,Excel/reporting-focused
+1831,1,Excel/reporting-focused
+1837,0,Full technical stack
+1840,0,Full technical stack
+1842,0,Full technical stack
+1843,2,SQL + BI/enterprise tools
+1845,0,Full technical stack
+1847,3,Python-first
+1851,3,Python-first
+1855,3,Python-first
+1856,0,Full technical stack
+1858,3,Python-first
+1859,0,Full technical stack
+1861,3,Python-first
+1863,0,Full technical stack
+1865,1,Excel/reporting-focused
+1866,0,Full technical stack
+1868,1,Excel/reporting-focused
+1869,1,Excel/reporting-focused
+1871,0,Full technical stack
+1872,1,Excel/reporting-focused
+1873,1,Excel/reporting-focused
+1874,3,Python-first
+1876,2,SQL + BI/enterprise tools
+1877,3,Python-first
+1879,2,SQL + BI/enterprise tools
+1881,3,Python-first
+1882,1,Excel/reporting-focused
+1884,2,SQL + BI/enterprise tools
+1889,2,SQL + BI/enterprise tools
+1890,3,Python-first
+1891,2,SQL + BI/enterprise tools
+1892,1,Excel/reporting-focused
+1895,1,Excel/reporting-focused
+1898,1,Excel/reporting-focused
+1901,1,Excel/reporting-focused
+1903,2,SQL + BI/enterprise tools
+1904,3,Python-first
+1905,3,Python-first
+1907,1,Excel/reporting-focused
+1908,1,Excel/reporting-focused
+1909,3,Python-first
+1910,2,SQL + BI/enterprise tools
+1911,0,Full technical stack
+1912,3,Python-first
+1913,2,SQL + BI/enterprise tools
+1915,0,Full technical stack
+1916,2,SQL + BI/enterprise tools
+1918,2,SQL + BI/enterprise tools
+1919,2,SQL + BI/enterprise tools
+1920,1,Excel/reporting-focused
+1921,1,Excel/reporting-focused
+1923,2,SQL + BI/enterprise tools
+1924,3,Python-first
+1925,0,Full technical stack
+1927,2,SQL + BI/enterprise tools
+1930,2,SQL + BI/enterprise tools
+1931,3,Python-first
+1932,0,Full technical stack
+1933,3,Python-first
+1936,0,Full technical stack
+1939,3,Python-first
+1940,2,SQL + BI/enterprise tools
+1942,2,SQL + BI/enterprise tools
+1945,2,SQL + BI/enterprise tools
+1946,0,Full technical stack
+1947,1,Excel/reporting-focused
+1949,1,Excel/reporting-focused
+1950,2,SQL + BI/enterprise tools
+1953,3,Python-first
+1957,1,Excel/reporting-focused
+1958,0,Full technical stack
+1959,3,Python-first
+1960,2,SQL + BI/enterprise tools
+1963,1,Excel/reporting-focused
+1964,1,Excel/reporting-focused
+1965,0,Full technical stack
+1967,2,SQL + BI/enterprise tools
+1971,0,Full technical stack
+1972,1,Excel/reporting-focused
+1973,2,SQL + BI/enterprise tools
+1975,2,SQL + BI/enterprise tools
+1980,1,Excel/reporting-focused
+1981,2,SQL + BI/enterprise tools
+1982,1,Excel/reporting-focused
+1983,3,Python-first
+1984,0,Full technical stack
+1985,1,Excel/reporting-focused
+1986,2,SQL + BI/enterprise tools
+1990,1,Excel/reporting-focused
+1991,0,Full technical stack
+1994,1,Excel/reporting-focused
+1995,1,Excel/reporting-focused
+1996,3,Python-first
+1998,0,Full technical stack
+2000,0,Full technical stack
+2001,3,Python-first
+2003,3,Python-first
+2006,0,Full technical stack
+2012,1,Excel/reporting-focused
+2013,3,Python-first
+2014,2,SQL + BI/enterprise tools
+2016,2,SQL + BI/enterprise tools
+2017,2,SQL + BI/enterprise tools
+2018,0,Full technical stack
+2019,1,Excel/reporting-focused
+2021,0,Full technical stack
+2022,0,Full technical stack
+2023,1,Excel/reporting-focused
+2024,2,SQL + BI/enterprise tools
+2025,2,SQL + BI/enterprise tools
+2027,1,Excel/reporting-focused
+2028,2,SQL + BI/enterprise tools
+2030,3,Python-first
+2031,1,Excel/reporting-focused
+2034,2,SQL + BI/enterprise tools
+2035,3,Python-first
+2036,2,SQL + BI/enterprise tools
+2038,2,SQL + BI/enterprise tools
+2040,0,Full technical stack
+2042,3,Python-first
+2043,1,Excel/reporting-focused
+2046,1,Excel/reporting-focused
+2047,3,Python-first
+2050,1,Excel/reporting-focused
+2052,3,Python-first
+2053,3,Python-first
+2055,1,Excel/reporting-focused
+2058,3,Python-first
+2059,2,SQL + BI/enterprise tools
+2060,3,Python-first
+2061,1,Excel/reporting-focused
+2062,2,SQL + BI/enterprise tools
+2063,2,SQL + BI/enterprise tools
+2064,3,Python-first
+2065,1,Excel/reporting-focused
+2067,1,Excel/reporting-focused
+2069,3,Python-first
+2071,2,SQL + BI/enterprise tools
+2072,2,SQL + BI/enterprise tools
+2074,1,Excel/reporting-focused
+2079,1,Excel/reporting-focused
+2080,3,Python-first
+2082,3,Python-first
+2085,1,Excel/reporting-focused
+2088,1,Excel/reporting-focused
+2089,3,Python-first
+2091,3,Python-first
+2092,0,Full technical stack
+2093,3,Python-first
+2095,1,Excel/reporting-focused
+2096,0,Full technical stack
+2097,3,Python-first
+2098,1,Excel/reporting-focused
+2102,3,Python-first
+2104,3,Python-first
+2105,3,Python-first
+2106,0,Full technical stack
+2108,3,Python-first
+2112,1,Excel/reporting-focused
+2115,0,Full technical stack
+2117,1,Excel/reporting-focused
+2118,0,Full technical stack
+2120,3,Python-first
+2121,2,SQL + BI/enterprise tools
+2123,1,Excel/reporting-focused
+2124,2,SQL + BI/enterprise tools
+2125,0,Full technical stack
+2128,1,Excel/reporting-focused
+2130,2,SQL + BI/enterprise tools
+2131,1,Excel/reporting-focused
+2133,2,SQL + BI/enterprise tools
+2134,1,Excel/reporting-focused
+2137,2,SQL + BI/enterprise tools
+2138,2,SQL + BI/enterprise tools
+2139,0,Full technical stack
+2140,1,Excel/reporting-focused
+2141,3,Python-first
+2143,3,Python-first
+2144,3,Python-first
+2145,0,Full technical stack
+2149,1,Excel/reporting-focused
+2150,2,SQL + BI/enterprise tools
+2154,3,Python-first
+2156,2,SQL + BI/enterprise tools
+2157,1,Excel/reporting-focused
+2158,3,Python-first
+2159,2,SQL + BI/enterprise tools
+2160,2,SQL + BI/enterprise tools
+2163,1,Excel/reporting-focused
+2164,2,SQL + BI/enterprise tools
+2165,3,Python-first
+2166,2,SQL + BI/enterprise tools
+2169,3,Python-first
+2171,0,Full technical stack
+2172,3,Python-first
+2173,1,Excel/reporting-focused
+2174,3,Python-first
+2177,0,Full technical stack
+2182,2,SQL + BI/enterprise tools
+2185,1,Excel/reporting-focused
+2186,3,Python-first
+2192,3,Python-first
+2193,0,Full technical stack
+2195,2,SQL + BI/enterprise tools
+2198,2,SQL + BI/enterprise tools
+2199,1,Excel/reporting-focused
+2200,3,Python-first
+2202,3,Python-first
+2204,2,SQL + BI/enterprise tools
+2207,0,Full technical stack
+2209,1,Excel/reporting-focused
+2210,2,SQL + BI/enterprise tools
+2211,0,Full technical stack
+2212,2,SQL + BI/enterprise tools
+2216,1,Excel/reporting-focused
+2217,1,Excel/reporting-focused
+2219,3,Python-first
+2221,3,Python-first
+2224,1,Excel/reporting-focused
+2227,3,Python-first
+2228,2,SQL + BI/enterprise tools
+2231,0,Full technical stack
+2234,0,Full technical stack
+2239,1,Excel/reporting-focused
+2240,1,Excel/reporting-focused
+2241,0,Full technical stack
+2242,0,Full technical stack
+2243,2,SQL + BI/enterprise tools
+2244,3,Python-first
+2245,0,Full technical stack
+2247,1,Excel/reporting-focused
+2248,0,Full technical stack
+2249,1,Excel/reporting-focused
+2250,1,Excel/reporting-focused
+2251,1,Excel/reporting-focused
+2252,0,Full technical stack
+2254,2,SQL + BI/enterprise tools
+2255,1,Excel/reporting-focused
+2256,3,Python-first
+2258,1,Excel/reporting-focused
+2260,0,Full technical stack
+2263,0,Full technical stack
+2264,3,Python-first
+2266,2,SQL + BI/enterprise tools
+2270,1,Excel/reporting-focused
+2271,2,SQL + BI/enterprise tools
+2272,1,Excel/reporting-focused
+2276,1,Excel/reporting-focused
+2279,3,Python-first
+2280,1,Excel/reporting-focused
+2285,0,Full technical stack
+2286,3,Python-first
+2288,1,Excel/reporting-focused
+2289,1,Excel/reporting-focused
+2290,0,Full technical stack
+2291,1,Excel/reporting-focused
+2295,3,Python-first
+2296,1,Excel/reporting-focused
+2297,0,Full technical stack
+2298,1,Excel/reporting-focused
+2299,3,Python-first
+2300,2,SQL + BI/enterprise tools
+2302,3,Python-first
+2308,1,Excel/reporting-focused
+2310,3,Python-first
+2311,2,SQL + BI/enterprise tools
+2313,1,Excel/reporting-focused
+2314,1,Excel/reporting-focused
+2318,1,Excel/reporting-focused
+2320,0,Full technical stack
+2321,0,Full technical stack
+2322,3,Python-first
+2323,3,Python-first
+2324,1,Excel/reporting-focused
+2325,2,SQL + BI/enterprise tools
+2326,1,Excel/reporting-focused
+2328,0,Full technical stack
+2329,0,Full technical stack
+2332,2,SQL + BI/enterprise tools
+2333,3,Python-first
+2334,2,SQL + BI/enterprise tools
+2335,2,SQL + BI/enterprise tools
+2336,2,SQL + BI/enterprise tools
+2337,3,Python-first
+2338,2,SQL + BI/enterprise tools
+2340,2,SQL + BI/enterprise tools
+2341,3,Python-first
+2345,1,Excel/reporting-focused
+2346,0,Full technical stack
+2347,2,SQL + BI/enterprise tools
+2349,2,SQL + BI/enterprise tools
+2351,0,Full technical stack
+2352,1,Excel/reporting-focused
+2353,2,SQL + BI/enterprise tools
+2354,1,Excel/reporting-focused
+2356,0,Full technical stack
+2358,0,Full technical stack
+2359,3,Python-first
+2362,2,SQL + BI/enterprise tools
+2364,0,Full technical stack
+2366,3,Python-first
+2368,2,SQL + BI/enterprise tools
+2369,3,Python-first
+2370,2,SQL + BI/enterprise tools
+2371,0,Full technical stack
+2372,3,Python-first
+2374,2,SQL + BI/enterprise tools
+2377,1,Excel/reporting-focused
+2378,0,Full technical stack
+2379,2,SQL + BI/enterprise tools
+2380,0,Full technical stack
+2381,1,Excel/reporting-focused
+2385,0,Full technical stack
+2388,3,Python-first
+2389,1,Excel/reporting-focused
+2390,1,Excel/reporting-focused
+2393,1,Excel/reporting-focused
+2394,1,Excel/reporting-focused
+2395,1,Excel/reporting-focused
+2396,1,Excel/reporting-focused
+2397,0,Full technical stack
+2398,1,Excel/reporting-focused
+2399,1,Excel/reporting-focused
+2400,2,SQL + BI/enterprise tools
+2403,3,Python-first
+2406,2,SQL + BI/enterprise tools
+2407,0,Full technical stack
+2408,0,Full technical stack
+2409,2,SQL + BI/enterprise tools
+2410,1,Excel/reporting-focused
+2411,1,Excel/reporting-focused
+2412,3,Python-first
+2413,3,Python-first
+2414,2,SQL + BI/enterprise tools
+2417,1,Excel/reporting-focused
+2418,3,Python-first
+2419,1,Excel/reporting-focused
+2421,1,Excel/reporting-focused
+2422,0,Full technical stack
+2425,2,SQL + BI/enterprise tools
+2427,0,Full technical stack
+2431,3,Python-first
+2432,1,Excel/reporting-focused
+2433,3,Python-first
+2434,1,Excel/reporting-focused
+2435,1,Excel/reporting-focused
+2440,3,Python-first
+2442,2,SQL + BI/enterprise tools
+2443,2,SQL + BI/enterprise tools
+2444,1,Excel/reporting-focused
+2446,1,Excel/reporting-focused
+2448,3,Python-first
+2450,1,Excel/reporting-focused
+2451,2,SQL + BI/enterprise tools
+2452,1,Excel/reporting-focused
+2453,0,Full technical stack
+2454,2,SQL + BI/enterprise tools
+2456,0,Full technical stack
+2457,3,Python-first
+2459,1,Excel/reporting-focused
+2460,0,Full technical stack
+2461,1,Excel/reporting-focused
+2462,2,SQL + BI/enterprise tools
+2463,2,SQL + BI/enterprise tools
+2464,0,Full technical stack
+2465,3,Python-first
+2466,2,SQL + BI/enterprise tools
+2468,2,SQL + BI/enterprise tools
+2469,2,SQL + BI/enterprise tools
+2470,3,Python-first
+2471,0,Full technical stack
+2472,3,Python-first
+2474,0,Full technical stack
+2476,1,Excel/reporting-focused
+2478,1,Excel/reporting-focused
+2479,2,SQL + BI/enterprise tools
+2480,1,Excel/reporting-focused
+2482,1,Excel/reporting-focused
+2484,1,Excel/reporting-focused
+2485,1,Excel/reporting-focused
+2487,0,Full technical stack
+2488,3,Python-first
+2490,3,Python-first
+2492,2,SQL + BI/enterprise tools
+2493,2,SQL + BI/enterprise tools
+2494,2,SQL + BI/enterprise tools
+2495,0,Full technical stack
+2496,1,Excel/reporting-focused
+2498,2,SQL + BI/enterprise tools
+2502,2,SQL + BI/enterprise tools
+2503,0,Full technical stack
+2504,3,Python-first
+2507,0,Full technical stack
+2508,0,Full technical stack
+2509,3,Python-first
+2511,1,Excel/reporting-focused
+2513,0,Full technical stack
+2514,2,SQL + BI/enterprise tools
+2518,1,Excel/reporting-focused
+2520,0,Full technical stack
+2523,1,Excel/reporting-focused
+2524,3,Python-first
+2525,0,Full technical stack
+2526,2,SQL + BI/enterprise tools
+2527,0,Full technical stack
+2529,0,Full technical stack
+2531,0,Full technical stack
+2532,2,SQL + BI/enterprise tools
+2536,0,Full technical stack
+2539,1,Excel/reporting-focused
+2540,1,Excel/reporting-focused
+2543,2,SQL + BI/enterprise tools
+2544,1,Excel/reporting-focused
+2545,2,SQL + BI/enterprise tools
+2546,3,Python-first
+2547,3,Python-first
+2548,1,Excel/reporting-focused
+2549,3,Python-first
+2550,0,Full technical stack
+2551,3,Python-first
+2552,2,SQL + BI/enterprise tools
+2553,3,Python-first
+2556,0,Full technical stack
+2557,1,Excel/reporting-focused
+2560,1,Excel/reporting-focused
+2563,1,Excel/reporting-focused
+2564,2,SQL + BI/enterprise tools
+2566,2,SQL + BI/enterprise tools
+2567,0,Full technical stack
+2568,0,Full technical stack
+2571,0,Full technical stack
+2572,2,SQL + BI/enterprise tools
+2574,1,Excel/reporting-focused
+2575,1,Excel/reporting-focused
+2576,1,Excel/reporting-focused
+2577,1,Excel/reporting-focused
+2578,0,Full technical stack
+2580,0,Full technical stack
+2581,1,Excel/reporting-focused
+2583,2,SQL + BI/enterprise tools
+2584,1,Excel/reporting-focused
+2588,1,Excel/reporting-focused
+2590,3,Python-first
+2593,3,Python-first
+2594,1,Excel/reporting-focused
+2595,0,Full technical stack
+2597,2,SQL + BI/enterprise tools
+2599,2,SQL + BI/enterprise tools
+2600,3,Python-first
+2602,1,Excel/reporting-focused
+2603,1,Excel/reporting-focused
+2605,2,SQL + BI/enterprise tools
+2606,1,Excel/reporting-focused
+2607,3,Python-first
+2609,1,Excel/reporting-focused
+2610,3,Python-first
+2614,1,Excel/reporting-focused
+2616,0,Full technical stack
+2620,0,Full technical stack
+2621,2,SQL + BI/enterprise tools
+2624,3,Python-first
+2625,2,SQL + BI/enterprise tools
+2627,0,Full technical stack
+2629,3,Python-first
+2631,1,Excel/reporting-focused
+2633,0,Full technical stack
+2634,2,SQL + BI/enterprise tools
+2635,3,Python-first
+2638,2,SQL + BI/enterprise tools
+2639,2,SQL + BI/enterprise tools
+2643,2,SQL + BI/enterprise tools
+2644,0,Full technical stack
+2646,2,SQL + BI/enterprise tools
+2647,2,SQL + BI/enterprise tools
+2649,1,Excel/reporting-focused
+2650,0,Full technical stack
+2652,0,Full technical stack
+2653,3,Python-first
+2654,2,SQL + BI/enterprise tools
+2655,1,Excel/reporting-focused
+2656,3,Python-first
+2657,3,Python-first
+2658,2,SQL + BI/enterprise tools
+2661,1,Excel/reporting-focused
+2662,1,Excel/reporting-focused
+2663,2,SQL + BI/enterprise tools
+2664,1,Excel/reporting-focused
+2666,0,Full technical stack
+2670,2,SQL + BI/enterprise tools
+2671,0,Full technical stack
+2673,2,SQL + BI/enterprise tools
+2675,3,Python-first
+2676,1,Excel/reporting-focused
+2677,3,Python-first
+2678,1,Excel/reporting-focused
+2679,3,Python-first
+2680,1,Excel/reporting-focused
+2681,3,Python-first
+2682,2,SQL + BI/enterprise tools
+2683,0,Full technical stack
+2686,2,SQL + BI/enterprise tools
+2687,1,Excel/reporting-focused
+2689,2,SQL + BI/enterprise tools
+2691,2,SQL + BI/enterprise tools
+2693,2,SQL + BI/enterprise tools
+2695,1,Excel/reporting-focused
+2696,1,Excel/reporting-focused
+2697,2,SQL + BI/enterprise tools
+2699,2,SQL + BI/enterprise tools
+2701,0,Full technical stack
+2703,1,Excel/reporting-focused
+2704,1,Excel/reporting-focused
+2705,0,Full technical stack
+2707,0,Full technical stack
+2708,0,Full technical stack
+2710,2,SQL + BI/enterprise tools
+2711,2,SQL + BI/enterprise tools
+2712,0,Full technical stack
+2714,1,Excel/reporting-focused
+2717,1,Excel/reporting-focused
+2719,1,Excel/reporting-focused
+2720,0,Full technical stack
+2722,2,SQL + BI/enterprise tools
+2723,1,Excel/reporting-focused
+2727,1,Excel/reporting-focused
+2728,2,SQL + BI/enterprise tools
+2729,3,Python-first
+2732,2,SQL + BI/enterprise tools
+2733,0,Full technical stack
+2735,2,SQL + BI/enterprise tools
+2736,0,Full technical stack
+2737,3,Python-first
+2739,0,Full technical stack
+2740,0,Full technical stack
+2742,3,Python-first
+2744,1,Excel/reporting-focused
+2745,0,Full technical stack
+2746,1,Excel/reporting-focused
+2747,1,Excel/reporting-focused
+2748,1,Excel/reporting-focused
+2750,1,Excel/reporting-focused
+2751,1,Excel/reporting-focused
+2752,3,Python-first
+2753,1,Excel/reporting-focused
+2754,0,Full technical stack
+2755,1,Excel/reporting-focused
+2756,2,SQL + BI/enterprise tools
+2757,1,Excel/reporting-focused
+2761,0,Full technical stack
+2763,2,SQL + BI/enterprise tools
+2765,0,Full technical stack
+2766,3,Python-first
+2768,1,Excel/reporting-focused
+2770,2,SQL + BI/enterprise tools
+2771,2,SQL + BI/enterprise tools
+2772,1,Excel/reporting-focused
+2773,3,Python-first
+2774,0,Full technical stack
+2778,1,Excel/reporting-focused
+2779,0,Full technical stack
+2782,2,SQL + BI/enterprise tools
+2783,3,Python-first
+2784,1,Excel/reporting-focused
+2785,0,Full technical stack
+2787,2,SQL + BI/enterprise tools
+2788,2,SQL + BI/enterprise tools
+2789,0,Full technical stack
+2790,2,SQL + BI/enterprise tools
+2791,3,Python-first
+2793,0,Full technical stack
+2794,2,SQL + BI/enterprise tools
+2795,0,Full technical stack
+2796,0,Full technical stack
+2797,1,Excel/reporting-focused
+2798,1,Excel/reporting-focused
+2800,1,Excel/reporting-focused
+2802,3,Python-first
+2803,1,Excel/reporting-focused
+2804,1,Excel/reporting-focused
+2806,3,Python-first
+2808,3,Python-first
+2811,1,Excel/reporting-focused
+2815,1,Excel/reporting-focused
+2817,3,Python-first
+2819,2,SQL + BI/enterprise tools
+2820,3,Python-first
+2821,1,Excel/reporting-focused
+2823,3,Python-first
+2825,2,SQL + BI/enterprise tools
+2827,0,Full technical stack
+2828,1,Excel/reporting-focused
+2829,0,Full technical stack
+2830,3,Python-first
+2831,0,Full technical stack
+2832,2,SQL + BI/enterprise tools
+2836,3,Python-first
+2837,3,Python-first
+2838,3,Python-first
+2839,2,SQL + BI/enterprise tools
+2840,3,Python-first
+2841,0,Full technical stack
+2843,2,SQL + BI/enterprise tools
+2844,2,SQL + BI/enterprise tools
+2846,3,Python-first
+2850,2,SQL + BI/enterprise tools
+2851,0,Full technical stack
+2853,3,Python-first
+2854,3,Python-first
+2855,1,Excel/reporting-focused
+2856,1,Excel/reporting-focused
+2858,1,Excel/reporting-focused
+2860,1,Excel/reporting-focused
+2861,2,SQL + BI/enterprise tools
+2862,1,Excel/reporting-focused
+2863,2,SQL + BI/enterprise tools
+2864,0,Full technical stack
+2865,0,Full technical stack
+2868,3,Python-first
+2872,0,Full technical stack
+2873,0,Full technical stack
+2874,3,Python-first
+2875,1,Excel/reporting-focused
+2876,0,Full technical stack
+2878,3,Python-first
+2880,1,Excel/reporting-focused
+2881,2,SQL + BI/enterprise tools
+2883,1,Excel/reporting-focused
+2884,3,Python-first
+2885,1,Excel/reporting-focused
+2886,1,Excel/reporting-focused
+2887,2,SQL + BI/enterprise tools
+2891,2,SQL + BI/enterprise tools
+2894,0,Full technical stack
+2898,2,SQL + BI/enterprise tools
+2900,2,SQL + BI/enterprise tools
+2901,3,Python-first
+2902,3,Python-first
+2904,0,Full technical stack
+2906,0,Full technical stack
+2908,1,Excel/reporting-focused
+2910,1,Excel/reporting-focused
+2919,2,SQL + BI/enterprise tools
+2920,2,SQL + BI/enterprise tools
+2923,1,Excel/reporting-focused
+2924,2,SQL + BI/enterprise tools
+2925,1,Excel/reporting-focused
+2926,3,Python-first
+2927,2,SQL + BI/enterprise tools
+2929,0,Full technical stack
+2930,2,SQL + BI/enterprise tools
+2931,3,Python-first
+2932,2,SQL + BI/enterprise tools
+2933,1,Excel/reporting-focused
+2937,1,Excel/reporting-focused
+2940,0,Full technical stack
+2941,1,Excel/reporting-focused
+2942,1,Excel/reporting-focused
+2943,2,SQL + BI/enterprise tools
+2944,3,Python-first
+2945,3,Python-first
+2946,1,Excel/reporting-focused
+2949,2,SQL + BI/enterprise tools
+2953,2,SQL + BI/enterprise tools
+2955,2,SQL + BI/enterprise tools
+2956,3,Python-first
+2958,2,SQL + BI/enterprise tools
+2960,0,Full technical stack
+2967,2,SQL + BI/enterprise tools
+2969,3,Python-first
+2970,1,Excel/reporting-focused
+2974,3,Python-first
+2977,3,Python-first
+2979,2,SQL + BI/enterprise tools
+2980,2,SQL + BI/enterprise tools
+2981,3,Python-first
+2982,2,SQL + BI/enterprise tools
+2987,0,Full technical stack
+2989,2,SQL + BI/enterprise tools
+2990,0,Full technical stack
+2991,1,Excel/reporting-focused
+2994,2,SQL + BI/enterprise tools
+2995,1,Excel/reporting-focused
+2997,2,SQL + BI/enterprise tools
+2998,0,Full technical stack
+2999,0,Full technical stack
+3002,3,Python-first
+3003,3,Python-first
+3004,2,SQL + BI/enterprise tools
+3006,2,SQL + BI/enterprise tools
+3008,0,Full technical stack
+3009,1,Excel/reporting-focused
+3010,2,SQL + BI/enterprise tools
+3011,3,Python-first
+3012,2,SQL + BI/enterprise tools
+3013,1,Excel/reporting-focused
+3014,3,Python-first
+3015,3,Python-first
+3017,0,Full technical stack
+3018,2,SQL + BI/enterprise tools
+3019,2,SQL + BI/enterprise tools
+3020,0,Full technical stack
+3021,0,Full technical stack
+3025,3,Python-first
+3026,1,Excel/reporting-focused
+3028,2,SQL + BI/enterprise tools
+3030,3,Python-first
+3033,2,SQL + BI/enterprise tools
+3035,2,SQL + BI/enterprise tools
+3037,3,Python-first
+3038,1,Excel/reporting-focused
+3044,3,Python-first
+3045,1,Excel/reporting-focused
+3047,0,Full technical stack
+3049,2,SQL + BI/enterprise tools
+3050,0,Full technical stack
+3051,2,SQL + BI/enterprise tools
+3054,2,SQL + BI/enterprise tools
+3055,3,Python-first
+3056,3,Python-first
+3057,2,SQL + BI/enterprise tools
+3058,0,Full technical stack
+3061,2,SQL + BI/enterprise tools
+3062,2,SQL + BI/enterprise tools
+3064,1,Excel/reporting-focused
+3065,1,Excel/reporting-focused
+3066,2,SQL + BI/enterprise tools
+3067,3,Python-first
+3069,0,Full technical stack
+3070,0,Full technical stack
+3071,0,Full technical stack
+3072,1,Excel/reporting-focused
+3073,1,Excel/reporting-focused
+3078,1,Excel/reporting-focused
+3081,1,Excel/reporting-focused
+3086,1,Excel/reporting-focused
+3087,0,Full technical stack
+3091,3,Python-first
+3092,3,Python-first
+3093,3,Python-first
+3094,1,Excel/reporting-focused
+3095,1,Excel/reporting-focused
+3096,2,SQL + BI/enterprise tools
+3100,0,Full technical stack
+3101,2,SQL + BI/enterprise tools
+3103,0,Full technical stack
+3105,1,Excel/reporting-focused
+3111,0,Full technical stack
+3113,3,Python-first
+3115,0,Full technical stack
+3116,2,SQL + BI/enterprise tools
+3117,0,Full technical stack
+3118,1,Excel/reporting-focused
+3119,1,Excel/reporting-focused
+3121,2,SQL + BI/enterprise tools
+3122,2,SQL + BI/enterprise tools
+3123,1,Excel/reporting-focused
+3124,3,Python-first
+3127,3,Python-first
+3128,0,Full technical stack
+3129,3,Python-first
+3130,2,SQL + BI/enterprise tools
+3132,3,Python-first
+3135,1,Excel/reporting-focused
+3136,1,Excel/reporting-focused
+3137,0,Full technical stack
+3138,3,Python-first
+3140,3,Python-first
+3141,1,Excel/reporting-focused
+3142,1,Excel/reporting-focused
+3145,3,Python-first
+3149,1,Excel/reporting-focused
+3152,2,SQL + BI/enterprise tools
+3156,3,Python-first
+3158,1,Excel/reporting-focused
+3160,0,Full technical stack
+3161,0,Full technical stack
+3164,2,SQL + BI/enterprise tools
+3168,0,Full technical stack
+3170,2,SQL + BI/enterprise tools
+3171,2,SQL + BI/enterprise tools
+3172,3,Python-first
+3174,0,Full technical stack
+3175,1,Excel/reporting-focused
+3176,0,Full technical stack
+3177,0,Full technical stack
+3178,2,SQL + BI/enterprise tools
+3179,1,Excel/reporting-focused
+3180,3,Python-first
+3181,2,SQL + BI/enterprise tools
+3182,1,Excel/reporting-focused
+3183,3,Python-first
+3184,1,Excel/reporting-focused
+3189,1,Excel/reporting-focused
+3190,3,Python-first
+3191,1,Excel/reporting-focused
+3195,0,Full technical stack
+3197,0,Full technical stack
+3200,2,SQL + BI/enterprise tools
+3203,3,Python-first
+3205,1,Excel/reporting-focused
+3207,3,Python-first
+3208,3,Python-first
+3213,2,SQL + BI/enterprise tools
+3214,2,SQL + BI/enterprise tools
+3216,1,Excel/reporting-focused
+3217,0,Full technical stack
+3219,2,SQL + BI/enterprise tools
+3221,2,SQL + BI/enterprise tools
+3222,2,SQL + BI/enterprise tools
+3227,1,Excel/reporting-focused
+3229,1,Excel/reporting-focused
+3231,1,Excel/reporting-focused
+3235,3,Python-first
+3239,0,Full technical stack
+3240,1,Excel/reporting-focused
+3241,2,SQL + BI/enterprise tools
+3246,3,Python-first
+3247,0,Full technical stack
+3249,1,Excel/reporting-focused
+3250,3,Python-first
+3252,3,Python-first
+3253,2,SQL + BI/enterprise tools
+3254,2,SQL + BI/enterprise tools
+3256,2,SQL + BI/enterprise tools
+3259,0,Full technical stack
+3260,3,Python-first
+3262,0,Full technical stack
+3263,1,Excel/reporting-focused
+3264,1,Excel/reporting-focused
+3269,1,Excel/reporting-focused
+3270,0,Full technical stack
+3271,2,SQL + BI/enterprise tools
+3272,3,Python-first
+3274,1,Excel/reporting-focused
+3275,1,Excel/reporting-focused
+3276,2,SQL + BI/enterprise tools
+3277,0,Full technical stack
+3279,2,SQL + BI/enterprise tools
+3280,3,Python-first
+3281,1,Excel/reporting-focused
+3282,1,Excel/reporting-focused
+3283,3,Python-first
+3285,2,SQL + BI/enterprise tools
+3286,3,Python-first
+3287,0,Full technical stack
+3288,0,Full technical stack
+3289,0,Full technical stack
+3291,3,Python-first
+3292,3,Python-first
+3296,3,Python-first
+3298,1,Excel/reporting-focused
+3299,2,SQL + BI/enterprise tools
+3300,3,Python-first
+3301,3,Python-first
+3306,1,Excel/reporting-focused
+3307,2,SQL + BI/enterprise tools
+3308,1,Excel/reporting-focused
+3311,2,SQL + BI/enterprise tools
+3312,3,Python-first
+3313,0,Full technical stack
+3314,3,Python-first
+3315,0,Full technical stack
+3317,1,Excel/reporting-focused
+3319,1,Excel/reporting-focused
+3320,1,Excel/reporting-focused
+3322,0,Full technical stack
+3323,2,SQL + BI/enterprise tools
+3325,1,Excel/reporting-focused
+3326,1,Excel/reporting-focused
+3327,3,Python-first
+3329,1,Excel/reporting-focused
+3331,2,SQL + BI/enterprise tools
+3332,0,Full technical stack
+3334,1,Excel/reporting-focused
+3335,0,Full technical stack
+3337,1,Excel/reporting-focused
+3339,1,Excel/reporting-focused
+3340,3,Python-first
+3341,2,SQL + BI/enterprise tools
+3342,0,Full technical stack
+3344,3,Python-first
+3347,2,SQL + BI/enterprise tools
+3350,3,Python-first
+3351,2,SQL + BI/enterprise tools
+3352,3,Python-first
+3353,2,SQL + BI/enterprise tools
+3356,0,Full technical stack
+3358,1,Excel/reporting-focused
+3361,2,SQL + BI/enterprise tools
+3363,0,Full technical stack
+3366,2,SQL + BI/enterprise tools
+3369,1,Excel/reporting-focused
+3370,3,Python-first
+3371,2,SQL + BI/enterprise tools
+3374,0,Full technical stack
+3377,3,Python-first
+3380,1,Excel/reporting-focused
+3383,1,Excel/reporting-focused
+3386,0,Full technical stack
+3388,2,SQL + BI/enterprise tools
+3389,2,SQL + BI/enterprise tools
+3392,3,Python-first
+3393,1,Excel/reporting-focused
+3394,0,Full technical stack
+3395,1,Excel/reporting-focused
+3396,3,Python-first
+3397,2,SQL + BI/enterprise tools
+3399,2,SQL + BI/enterprise tools
+3402,2,SQL + BI/enterprise tools
+3404,2,SQL + BI/enterprise tools
+3405,2,SQL + BI/enterprise tools
+3407,3,Python-first
+3409,0,Full technical stack
+3410,0,Full technical stack
+3414,0,Full technical stack
+3418,2,SQL + BI/enterprise tools
+3423,0,Full technical stack
+3424,2,SQL + BI/enterprise tools
+3427,2,SQL + BI/enterprise tools
+3428,1,Excel/reporting-focused
+3429,1,Excel/reporting-focused
+3430,1,Excel/reporting-focused
+3434,3,Python-first
+3435,1,Excel/reporting-focused
+3436,0,Full technical stack
+3437,2,SQL + BI/enterprise tools
+3439,2,SQL + BI/enterprise tools
+3440,2,SQL + BI/enterprise tools
+3441,3,Python-first
+3444,3,Python-first
+3447,2,SQL + BI/enterprise tools
+3450,1,Excel/reporting-focused
+3452,3,Python-first
+3453,2,SQL + BI/enterprise tools
+3454,3,Python-first
+3456,3,Python-first
+3461,1,Excel/reporting-focused
+3463,2,SQL + BI/enterprise tools
+3464,1,Excel/reporting-focused
+3467,1,Excel/reporting-focused
+3470,0,Full technical stack
+3472,2,SQL + BI/enterprise tools
+3473,2,SQL + BI/enterprise tools
+3474,1,Excel/reporting-focused
+3475,0,Full technical stack
+3477,3,Python-first
+3478,2,SQL + BI/enterprise tools
+3479,0,Full technical stack
+3480,3,Python-first
+3482,2,SQL + BI/enterprise tools
+3483,1,Excel/reporting-focused
+3484,3,Python-first
+3491,1,Excel/reporting-focused
+3494,1,Excel/reporting-focused
+3496,0,Full technical stack
+3498,1,Excel/reporting-focused
+3499,0,Full technical stack
+3502,3,Python-first
+3504,2,SQL + BI/enterprise tools
+3505,0,Full technical stack
+3507,1,Excel/reporting-focused
+3508,1,Excel/reporting-focused
+3509,3,Python-first
+3510,3,Python-first
+3512,0,Full technical stack
+3514,1,Excel/reporting-focused
+3515,2,SQL + BI/enterprise tools
+3516,0,Full technical stack
+3519,1,Excel/reporting-focused
+3520,3,Python-first
+3521,1,Excel/reporting-focused
+3522,0,Full technical stack
+3523,2,SQL + BI/enterprise tools
+3529,2,SQL + BI/enterprise tools
+3532,2,SQL + BI/enterprise tools
+3534,2,SQL + BI/enterprise tools
+3535,3,Python-first
+3538,0,Full technical stack
+3539,3,Python-first
+3540,0,Full technical stack
+3541,3,Python-first
+3544,3,Python-first
+3547,2,SQL + BI/enterprise tools
+3548,2,SQL + BI/enterprise tools
+3550,3,Python-first
+3554,2,SQL + BI/enterprise tools
+3555,1,Excel/reporting-focused
+3557,2,SQL + BI/enterprise tools
+3559,3,Python-first
+3562,2,SQL + BI/enterprise tools
+3565,3,Python-first
+3567,3,Python-first
+3573,1,Excel/reporting-focused
+3574,3,Python-first
+3577,3,Python-first
+3578,3,Python-first
+3580,1,Excel/reporting-focused
+3581,3,Python-first
+3582,1,Excel/reporting-focused
+3584,2,SQL + BI/enterprise tools
+3590,1,Excel/reporting-focused
+3591,3,Python-first
+3593,2,SQL + BI/enterprise tools
+3594,3,Python-first
+3595,3,Python-first
+3597,1,Excel/reporting-focused
+3601,3,Python-first
+3606,2,SQL + BI/enterprise tools
+3607,3,Python-first
+3609,1,Excel/reporting-focused
+3610,0,Full technical stack
+3614,2,SQL + BI/enterprise tools
+3615,1,Excel/reporting-focused
+3616,3,Python-first
+3617,1,Excel/reporting-focused
+3618,2,SQL + BI/enterprise tools
+3621,0,Full technical stack
+3622,0,Full technical stack
+3623,3,Python-first
+3625,0,Full technical stack
+3627,2,SQL + BI/enterprise tools
+3628,1,Excel/reporting-focused
+3632,3,Python-first
+3633,0,Full technical stack
+3638,3,Python-first
+3640,0,Full technical stack
+3642,0,Full technical stack
+3644,1,Excel/reporting-focused
+3648,0,Full technical stack
+3649,3,Python-first
+3652,1,Excel/reporting-focused
+3653,1,Excel/reporting-focused
+3654,3,Python-first
+3655,1,Excel/reporting-focused
+3657,2,SQL + BI/enterprise tools
+3658,2,SQL + BI/enterprise tools
+3661,0,Full technical stack
+3662,3,Python-first
+3664,3,Python-first
+3665,0,Full technical stack
+3666,0,Full technical stack
+3667,2,SQL + BI/enterprise tools
+3668,2,SQL + BI/enterprise tools
+3669,3,Python-first
+3670,0,Full technical stack
+3671,1,Excel/reporting-focused
+3672,1,Excel/reporting-focused
+3674,1,Excel/reporting-focused
+3675,3,Python-first
+3678,1,Excel/reporting-focused
+3680,0,Full technical stack
+3683,1,Excel/reporting-focused
+3684,1,Excel/reporting-focused
+3687,0,Full technical stack
+3688,0,Full technical stack
+3690,2,SQL + BI/enterprise tools
+3692,1,Excel/reporting-focused
+3694,2,SQL + BI/enterprise tools
+3695,1,Excel/reporting-focused
+3700,0,Full technical stack
+3703,0,Full technical stack
+3704,3,Python-first
+3707,2,SQL + BI/enterprise tools
+3708,1,Excel/reporting-focused
+3711,2,SQL + BI/enterprise tools
+3712,2,SQL + BI/enterprise tools
+3713,1,Excel/reporting-focused
+3715,2,SQL + BI/enterprise tools
+3716,2,SQL + BI/enterprise tools
+3721,2,SQL + BI/enterprise tools
+3723,1,Excel/reporting-focused
+3724,1,Excel/reporting-focused
+3726,0,Full technical stack
+3727,1,Excel/reporting-focused
+3729,2,SQL + BI/enterprise tools
+3730,3,Python-first
+3731,1,Excel/reporting-focused
+3734,1,Excel/reporting-focused
+3736,1,Excel/reporting-focused
+3737,0,Full technical stack
+3738,1,Excel/reporting-focused
+3739,3,Python-first
+3742,0,Full technical stack
+3743,1,Excel/reporting-focused
+3744,1,Excel/reporting-focused
+3745,3,Python-first
+3746,3,Python-first
+3748,0,Full technical stack
+3751,3,Python-first
+3752,1,Excel/reporting-focused
+3754,2,SQL + BI/enterprise tools
+3755,2,SQL + BI/enterprise tools
+3756,3,Python-first
+3758,1,Excel/reporting-focused
+3759,2,SQL + BI/enterprise tools
+3760,2,SQL + BI/enterprise tools
+3764,0,Full technical stack
+3765,1,Excel/reporting-focused
+3770,2,SQL + BI/enterprise tools
+3771,3,Python-first
+3774,2,SQL + BI/enterprise tools
+3775,0,Full technical stack
+3777,3,Python-first
+3780,2,SQL + BI/enterprise tools
+3781,2,SQL + BI/enterprise tools
+3784,0,Full technical stack
+3787,2,SQL + BI/enterprise tools
+3788,0,Full technical stack
+3789,0,Full technical stack
+3790,0,Full technical stack
+3791,3,Python-first
+3792,0,Full technical stack
+3793,1,Excel/reporting-focused
+3796,0,Full technical stack
+3801,0,Full technical stack
+3802,1,Excel/reporting-focused
+3803,0,Full technical stack
+3804,3,Python-first
+3808,2,SQL + BI/enterprise tools
+3809,3,Python-first
+3810,1,Excel/reporting-focused
+3811,0,Full technical stack
+3812,0,Full technical stack
+3813,0,Full technical stack
+3815,2,SQL + BI/enterprise tools
+3817,1,Excel/reporting-focused
+3819,2,SQL + BI/enterprise tools
+3823,0,Full technical stack
+3825,1,Excel/reporting-focused
+3827,1,Excel/reporting-focused
+3828,3,Python-first
+3831,3,Python-first
+3832,2,SQL + BI/enterprise tools
+3841,3,Python-first
+3842,2,SQL + BI/enterprise tools
+3843,0,Full technical stack
+3845,2,SQL + BI/enterprise tools
+3847,0,Full technical stack
+3849,3,Python-first
+3852,3,Python-first
+3853,2,SQL + BI/enterprise tools
+3855,0,Full technical stack
+3856,3,Python-first
+3858,3,Python-first
+3859,3,Python-first
+3861,1,Excel/reporting-focused
+3862,3,Python-first
+3863,0,Full technical stack
+3864,1,Excel/reporting-focused
+3865,2,SQL + BI/enterprise tools
+3866,2,SQL + BI/enterprise tools
+3868,1,Excel/reporting-focused
+3869,1,Excel/reporting-focused
+3873,0,Full technical stack
+3874,3,Python-first
+3876,2,SQL + BI/enterprise tools
+3882,2,SQL + BI/enterprise tools
+3883,1,Excel/reporting-focused
+3884,2,SQL + BI/enterprise tools
+3885,0,Full technical stack
+3886,2,SQL + BI/enterprise tools
+3888,0,Full technical stack
+3889,1,Excel/reporting-focused
+3890,0,Full technical stack
+3892,3,Python-first
+3893,3,Python-first
+3894,1,Excel/reporting-focused
+3895,1,Excel/reporting-focused
+3896,2,SQL + BI/enterprise tools
+3898,3,Python-first
+3899,3,Python-first
+3901,2,SQL + BI/enterprise tools
+3904,2,SQL + BI/enterprise tools
+3905,0,Full technical stack
+3906,1,Excel/reporting-focused
+3908,3,Python-first
+3909,1,Excel/reporting-focused
+3911,1,Excel/reporting-focused
+3913,1,Excel/reporting-focused
+3916,3,Python-first
+3917,1,Excel/reporting-focused
+3918,0,Full technical stack
+3920,2,SQL + BI/enterprise tools
+3922,3,Python-first
+3925,1,Excel/reporting-focused
+3926,1,Excel/reporting-focused
+3927,3,Python-first
+3928,1,Excel/reporting-focused
+3930,1,Excel/reporting-focused
+3932,2,SQL + BI/enterprise tools
+3933,3,Python-first
+3935,2,SQL + BI/enterprise tools
+3941,0,Full technical stack
+3944,1,Excel/reporting-focused
+3945,1,Excel/reporting-focused
+3946,1,Excel/reporting-focused
+3947,3,Python-first
+3948,0,Full technical stack
+3949,1,Excel/reporting-focused
+3950,1,Excel/reporting-focused
+3951,1,Excel/reporting-focused
+3953,0,Full technical stack
+3954,0,Full technical stack
+3958,1,Excel/reporting-focused
+3962,1,Excel/reporting-focused
+3964,0,Full technical stack
+3965,0,Full technical stack
+3966,0,Full technical stack
+3967,2,SQL + BI/enterprise tools
+3968,1,Excel/reporting-focused
+3969,1,Excel/reporting-focused
+3970,1,Excel/reporting-focused
+3971,3,Python-first
+3972,1,Excel/reporting-focused
+3973,3,Python-first
+3975,2,SQL + BI/enterprise tools
+3976,2,SQL + BI/enterprise tools
+3977,1,Excel/reporting-focused
+3978,2,SQL + BI/enterprise tools
+3979,0,Full technical stack
+3980,1,Excel/reporting-focused
+3984,2,SQL + BI/enterprise tools
+3988,1,Excel/reporting-focused
+3990,0,Full technical stack
+3991,3,Python-first
+3992,1,Excel/reporting-focused
+3994,1,Excel/reporting-focused
+3995,3,Python-first
+3997,2,SQL + BI/enterprise tools
+3998,1,Excel/reporting-focused
+4000,2,SQL + BI/enterprise tools
+4002,0,Full technical stack
+4003,2,SQL + BI/enterprise tools
+4006,0,Full technical stack
+4007,2,SQL + BI/enterprise tools
+4008,2,SQL + BI/enterprise tools
+4009,0,Full technical stack
+4011,2,SQL + BI/enterprise tools
+4012,0,Full technical stack
+4013,1,Excel/reporting-focused
+4014,1,Excel/reporting-focused
+4016,3,Python-first
+4017,0,Full technical stack
+4019,2,SQL + BI/enterprise tools
+4020,0,Full technical stack
+4022,2,SQL + BI/enterprise tools
+4029,1,Excel/reporting-focused
+4032,3,Python-first
+4034,2,SQL + BI/enterprise tools
+4035,3,Python-first
+4037,1,Excel/reporting-focused
+4039,0,Full technical stack
+4044,3,Python-first
+4047,1,Excel/reporting-focused
+4051,0,Full technical stack
+4054,2,SQL + BI/enterprise tools
+4059,3,Python-first
+4060,2,SQL + BI/enterprise tools
+4062,2,SQL + BI/enterprise tools
+4065,2,SQL + BI/enterprise tools
+4066,3,Python-first
+4068,2,SQL + BI/enterprise tools
+4069,3,Python-first
+4071,1,Excel/reporting-focused
+4072,1,Excel/reporting-focused
+4076,0,Full technical stack
+4077,1,Excel/reporting-focused
+4078,2,SQL + BI/enterprise tools
+4079,1,Excel/reporting-focused
+4082,1,Excel/reporting-focused
+4084,3,Python-first
+4085,1,Excel/reporting-focused
+4089,2,SQL + BI/enterprise tools
+4090,1,Excel/reporting-focused
+4091,2,SQL + BI/enterprise tools
+4094,1,Excel/reporting-focused
+4099,3,Python-first
+4100,1,Excel/reporting-focused
+4101,1,Excel/reporting-focused
+4102,0,Full technical stack
+4103,1,Excel/reporting-focused
+4105,0,Full technical stack
+4106,3,Python-first
+4107,1,Excel/reporting-focused
+4113,3,Python-first
+4114,0,Full technical stack
+4115,3,Python-first
+4116,2,SQL + BI/enterprise tools
+4119,1,Excel/reporting-focused
+4120,1,Excel/reporting-focused
+4121,3,Python-first
+4123,0,Full technical stack
+4124,0,Full technical stack
+4125,2,SQL + BI/enterprise tools
+4126,2,SQL + BI/enterprise tools
+4127,3,Python-first
+4129,1,Excel/reporting-focused
+4132,3,Python-first
+4135,3,Python-first
+4137,3,Python-first
+4142,3,Python-first
+4143,0,Full technical stack
+4144,2,SQL + BI/enterprise tools
+4145,2,SQL + BI/enterprise tools
+4147,2,SQL + BI/enterprise tools
+4148,2,SQL + BI/enterprise tools
+4149,2,SQL + BI/enterprise tools
+4150,2,SQL + BI/enterprise tools
+4154,0,Full technical stack
+4155,3,Python-first
+4158,1,Excel/reporting-focused
+4159,2,SQL + BI/enterprise tools
+4160,2,SQL + BI/enterprise tools
+4161,2,SQL + BI/enterprise tools
+4163,2,SQL + BI/enterprise tools
+4169,2,SQL + BI/enterprise tools
+4174,2,SQL + BI/enterprise tools
+4175,2,SQL + BI/enterprise tools
+4177,0,Full technical stack
+4179,2,SQL + BI/enterprise tools
+4181,0,Full technical stack
+4182,1,Excel/reporting-focused
+4183,0,Full technical stack
+4184,0,Full technical stack
+4185,2,SQL + BI/enterprise tools
+4186,1,Excel/reporting-focused
+4187,1,Excel/reporting-focused
+4188,0,Full technical stack
+4189,0,Full technical stack
+4190,0,Full technical stack
+4193,2,SQL + BI/enterprise tools
+4194,0,Full technical stack
+4196,0,Full technical stack
+4198,3,Python-first
+4199,2,SQL + BI/enterprise tools
+4203,2,SQL + BI/enterprise tools
+4205,1,Excel/reporting-focused
+4206,1,Excel/reporting-focused
+4207,3,Python-first
+4208,3,Python-first
+4209,0,Full technical stack
+4210,2,SQL + BI/enterprise tools
+4211,2,SQL + BI/enterprise tools
+4212,3,Python-first
+4214,0,Full technical stack
+4215,2,SQL + BI/enterprise tools
+4216,1,Excel/reporting-focused
+4217,0,Full technical stack
+4221,3,Python-first
+4223,0,Full technical stack
+4225,2,SQL + BI/enterprise tools
+4227,3,Python-first
+4228,0,Full technical stack
+4232,0,Full technical stack
+4234,3,Python-first
+4235,2,SQL + BI/enterprise tools
+4240,1,Excel/reporting-focused
+4243,1,Excel/reporting-focused
+4244,3,Python-first
+4245,1,Excel/reporting-focused
+4246,1,Excel/reporting-focused
+4248,1,Excel/reporting-focused
+4250,3,Python-first
+4251,0,Full technical stack
+4253,1,Excel/reporting-focused
+4254,1,Excel/reporting-focused
+4255,1,Excel/reporting-focused
+4256,1,Excel/reporting-focused
+4258,0,Full technical stack
+4263,2,SQL + BI/enterprise tools
+4264,1,Excel/reporting-focused
+4266,2,SQL + BI/enterprise tools
+4268,0,Full technical stack
+4269,0,Full technical stack
+4270,2,SQL + BI/enterprise tools
+4271,3,Python-first
+4273,0,Full technical stack
+4276,3,Python-first
+4277,1,Excel/reporting-focused
+4278,1,Excel/reporting-focused
+4279,3,Python-first
+4280,2,SQL + BI/enterprise tools
+4285,3,Python-first
+4286,3,Python-first
+4287,0,Full technical stack
+4288,2,SQL + BI/enterprise tools
+4291,0,Full technical stack
+4294,1,Excel/reporting-focused
+4296,2,SQL + BI/enterprise tools
+4297,1,Excel/reporting-focused
+4299,3,Python-first
+4301,1,Excel/reporting-focused
+4302,2,SQL + BI/enterprise tools
+4303,0,Full technical stack
+4305,1,Excel/reporting-focused
+4306,1,Excel/reporting-focused
+4308,2,SQL + BI/enterprise tools
+4309,1,Excel/reporting-focused
+4310,3,Python-first
+4311,3,Python-first
+4312,1,Excel/reporting-focused
+4313,2,SQL + BI/enterprise tools
+4314,2,SQL + BI/enterprise tools
+4315,0,Full technical stack
+4316,2,SQL + BI/enterprise tools
+4318,2,SQL + BI/enterprise tools
+4320,0,Full technical stack
+4326,2,SQL + BI/enterprise tools
+4329,3,Python-first
+4330,1,Excel/reporting-focused
+4333,3,Python-first
+4335,2,SQL + BI/enterprise tools
+4338,1,Excel/reporting-focused
+4339,3,Python-first
+4341,2,SQL + BI/enterprise tools
+4342,2,SQL + BI/enterprise tools
+4344,1,Excel/reporting-focused
+4345,1,Excel/reporting-focused
+4346,1,Excel/reporting-focused
+4347,3,Python-first
+4350,0,Full technical stack
+4351,0,Full technical stack
+4352,3,Python-first
+4353,1,Excel/reporting-focused
+4354,3,Python-first
+4355,2,SQL + BI/enterprise tools
+4356,0,Full technical stack
+4358,1,Excel/reporting-focused
+4359,1,Excel/reporting-focused
+4361,1,Excel/reporting-focused
+4363,1,Excel/reporting-focused
+4364,3,Python-first
+4365,3,Python-first
+4366,1,Excel/reporting-focused
+4367,1,Excel/reporting-focused
+4368,3,Python-first
+4370,0,Full technical stack
+4374,1,Excel/reporting-focused
+4375,2,SQL + BI/enterprise tools
+4379,1,Excel/reporting-focused
+4382,2,SQL + BI/enterprise tools
+4383,0,Full technical stack
+4384,3,Python-first
+4385,1,Excel/reporting-focused
+4386,1,Excel/reporting-focused
+4387,3,Python-first
+4388,1,Excel/reporting-focused
+4389,0,Full technical stack
+4391,1,Excel/reporting-focused
+4392,0,Full technical stack
+4395,1,Excel/reporting-focused
+4398,2,SQL + BI/enterprise tools
+4399,1,Excel/reporting-focused
+4401,3,Python-first
+4402,1,Excel/reporting-focused
+4403,2,SQL + BI/enterprise tools
+4405,2,SQL + BI/enterprise tools
+4406,2,SQL + BI/enterprise tools
+4407,0,Full technical stack
+4409,2,SQL + BI/enterprise tools
+4410,1,Excel/reporting-focused
+4412,2,SQL + BI/enterprise tools
+4415,0,Full technical stack
+4417,3,Python-first
+4418,3,Python-first
+4419,0,Full technical stack
+4420,2,SQL + BI/enterprise tools
+4421,3,Python-first
+4422,1,Excel/reporting-focused
+4423,0,Full technical stack
+4424,1,Excel/reporting-focused
+4425,1,Excel/reporting-focused
+4426,0,Full technical stack
+4427,0,Full technical stack
+4428,0,Full technical stack
+4429,0,Full technical stack
+4430,3,Python-first
+4431,0,Full technical stack
+4432,1,Excel/reporting-focused
+4435,1,Excel/reporting-focused
+4436,3,Python-first
+4439,3,Python-first
+4441,3,Python-first
+4442,2,SQL + BI/enterprise tools
+4443,0,Full technical stack
+4444,2,SQL + BI/enterprise tools
+4447,2,SQL + BI/enterprise tools
+4449,3,Python-first
+4450,0,Full technical stack
+4452,1,Excel/reporting-focused
+4455,0,Full technical stack
+4456,3,Python-first
+4457,2,SQL + BI/enterprise tools
+4458,1,Excel/reporting-focused
+4460,2,SQL + BI/enterprise tools
+4462,2,SQL + BI/enterprise tools
+4464,2,SQL + BI/enterprise tools
+4465,1,Excel/reporting-focused
+4467,3,Python-first
+4468,1,Excel/reporting-focused
+4471,0,Full technical stack
+4475,2,SQL + BI/enterprise tools
+4480,2,SQL + BI/enterprise tools
+4483,0,Full technical stack
+4486,2,SQL + BI/enterprise tools
+4488,1,Excel/reporting-focused
+4491,3,Python-first
+4493,3,Python-first
+4494,1,Excel/reporting-focused
+4495,0,Full technical stack
+4496,1,Excel/reporting-focused
+4497,0,Full technical stack
+4498,1,Excel/reporting-focused
+4500,1,Excel/reporting-focused
+4506,2,SQL + BI/enterprise tools
+4507,0,Full technical stack
+4511,3,Python-first
+4512,3,Python-first
+4513,0,Full technical stack
+4516,0,Full technical stack
+4517,2,SQL + BI/enterprise tools
+4521,1,Excel/reporting-focused
+4522,3,Python-first
+4523,0,Full technical stack
+4524,2,SQL + BI/enterprise tools
+4526,1,Excel/reporting-focused
+4529,0,Full technical stack
+4530,2,SQL + BI/enterprise tools
+4531,1,Excel/reporting-focused
+4533,0,Full technical stack
+4535,3,Python-first
+4536,1,Excel/reporting-focused
+4541,2,SQL + BI/enterprise tools
+4544,1,Excel/reporting-focused
+4546,3,Python-first
+4549,1,Excel/reporting-focused
+4550,2,SQL + BI/enterprise tools
+4551,1,Excel/reporting-focused
+4555,2,SQL + BI/enterprise tools
+4556,0,Full technical stack
+4557,0,Full technical stack
+4558,3,Python-first
+4560,3,Python-first
+4561,2,SQL + BI/enterprise tools
+4562,2,SQL + BI/enterprise tools
+4563,0,Full technical stack
+4568,3,Python-first
+4570,0,Full technical stack
+4571,1,Excel/reporting-focused
+4573,0,Full technical stack
+4574,2,SQL + BI/enterprise tools
+4576,2,SQL + BI/enterprise tools
+4577,2,SQL + BI/enterprise tools
+4578,1,Excel/reporting-focused
+4579,1,Excel/reporting-focused
+4580,0,Full technical stack
+4583,2,SQL + BI/enterprise tools
+4584,1,Excel/reporting-focused
+4586,2,SQL + BI/enterprise tools
+4587,2,SQL + BI/enterprise tools
+4589,3,Python-first
+4590,1,Excel/reporting-focused
+4592,3,Python-first
+4593,2,SQL + BI/enterprise tools
+4594,0,Full technical stack
+4597,3,Python-first
+4598,3,Python-first
+4599,1,Excel/reporting-focused
+4601,0,Full technical stack
+4602,3,Python-first
+4603,2,SQL + BI/enterprise tools
+4605,1,Excel/reporting-focused
+4606,2,SQL + BI/enterprise tools
+4607,2,SQL + BI/enterprise tools
+4609,1,Excel/reporting-focused
+4612,2,SQL + BI/enterprise tools
+4614,2,SQL + BI/enterprise tools
+4615,0,Full technical stack
+4616,0,Full technical stack
+4620,0,Full technical stack
+4621,2,SQL + BI/enterprise tools
+4622,0,Full technical stack
+4625,1,Excel/reporting-focused
+4629,1,Excel/reporting-focused
+4630,1,Excel/reporting-focused
+4633,2,SQL + BI/enterprise tools
+4636,1,Excel/reporting-focused
+4642,1,Excel/reporting-focused
+4643,1,Excel/reporting-focused
+4644,1,Excel/reporting-focused
+4645,3,Python-first
+4646,3,Python-first
+4647,0,Full technical stack
+4648,2,SQL + BI/enterprise tools
+4650,2,SQL + BI/enterprise tools
+4651,0,Full technical stack
+4653,2,SQL + BI/enterprise tools
+4655,1,Excel/reporting-focused
+4656,3,Python-first
+4657,2,SQL + BI/enterprise tools
+4659,2,SQL + BI/enterprise tools
+4663,2,SQL + BI/enterprise tools
+4666,3,Python-first
+4667,3,Python-first
+4668,1,Excel/reporting-focused
+4670,1,Excel/reporting-focused
+4671,1,Excel/reporting-focused
+4673,0,Full technical stack
+4675,2,SQL + BI/enterprise tools
+4676,1,Excel/reporting-focused
+4677,3,Python-first
+4678,3,Python-first
+4679,1,Excel/reporting-focused
+4682,0,Full technical stack
+4685,2,SQL + BI/enterprise tools
+4687,0,Full technical stack
+4690,3,Python-first
+4691,2,SQL + BI/enterprise tools
+4692,0,Full technical stack
+4693,2,SQL + BI/enterprise tools
+4694,2,SQL + BI/enterprise tools
+4696,1,Excel/reporting-focused
+4697,2,SQL + BI/enterprise tools
+4698,1,Excel/reporting-focused
+4699,0,Full technical stack
+4705,0,Full technical stack
+4708,2,SQL + BI/enterprise tools
+4709,3,Python-first
+4710,1,Excel/reporting-focused
+4711,2,SQL + BI/enterprise tools
+4716,3,Python-first
+4717,1,Excel/reporting-focused
+4719,0,Full technical stack
+4721,1,Excel/reporting-focused
+4722,3,Python-first
+4723,3,Python-first
+4725,3,Python-first
+4728,3,Python-first
+4729,0,Full technical stack
+4732,2,SQL + BI/enterprise tools
+4733,2,SQL + BI/enterprise tools
+4734,2,SQL + BI/enterprise tools
+4736,2,SQL + BI/enterprise tools
+4738,0,Full technical stack
+4740,3,Python-first
+4741,2,SQL + BI/enterprise tools
+4742,2,SQL + BI/enterprise tools
+4749,3,Python-first
+4751,2,SQL + BI/enterprise tools
+4754,2,SQL + BI/enterprise tools
+4755,3,Python-first
+4756,0,Full technical stack
+4758,0,Full technical stack
+4759,3,Python-first
+4760,1,Excel/reporting-focused
+4763,1,Excel/reporting-focused
+4764,2,SQL + BI/enterprise tools
+4765,2,SQL + BI/enterprise tools
+4766,3,Python-first
+4768,0,Full technical stack
+4770,3,Python-first
+4771,2,SQL + BI/enterprise tools
+4773,1,Excel/reporting-focused
+4775,1,Excel/reporting-focused
+4776,0,Full technical stack
+4777,3,Python-first
+4778,0,Full technical stack
+4780,1,Excel/reporting-focused
+4783,0,Full technical stack
+4787,1,Excel/reporting-focused
+4788,1,Excel/reporting-focused
+4789,0,Full technical stack
+4790,2,SQL + BI/enterprise tools
+4791,0,Full technical stack
+4792,1,Excel/reporting-focused
+4793,3,Python-first
+4795,3,Python-first
+4796,2,SQL + BI/enterprise tools
+4797,2,SQL + BI/enterprise tools
+4798,1,Excel/reporting-focused
+4799,3,Python-first
+4800,1,Excel/reporting-focused
+4802,0,Full technical stack
+4805,0,Full technical stack
+4806,1,Excel/reporting-focused
+4807,2,SQL + BI/enterprise tools
+4808,0,Full technical stack
+4809,3,Python-first
+4810,1,Excel/reporting-focused
+4811,2,SQL + BI/enterprise tools
+4813,3,Python-first
+4815,1,Excel/reporting-focused
+4819,0,Full technical stack
+4820,2,SQL + BI/enterprise tools
+4821,2,SQL + BI/enterprise tools
+4824,3,Python-first
+4825,0,Full technical stack
+4826,2,SQL + BI/enterprise tools
+4828,0,Full technical stack
+4829,1,Excel/reporting-focused
+4831,3,Python-first
+4833,0,Full technical stack
+4839,2,SQL + BI/enterprise tools
+4840,2,SQL + BI/enterprise tools
+4841,1,Excel/reporting-focused
+4845,1,Excel/reporting-focused
+4846,0,Full technical stack
+4847,1,Excel/reporting-focused
+4848,3,Python-first
+4850,2,SQL + BI/enterprise tools
+4851,0,Full technical stack
+4852,2,SQL + BI/enterprise tools
+4855,2,SQL + BI/enterprise tools
+4857,0,Full technical stack
+4859,3,Python-first
+4860,2,SQL + BI/enterprise tools
+4861,2,SQL + BI/enterprise tools
+4863,2,SQL + BI/enterprise tools
+4864,3,Python-first
+4866,0,Full technical stack
+4870,2,SQL + BI/enterprise tools
+4871,0,Full technical stack
+4872,2,SQL + BI/enterprise tools
+4873,1,Excel/reporting-focused
+4875,3,Python-first
+4876,1,Excel/reporting-focused
+4879,0,Full technical stack
+4880,1,Excel/reporting-focused
+4881,0,Full technical stack
+4883,2,SQL + BI/enterprise tools
+4884,1,Excel/reporting-focused
+4885,2,SQL + BI/enterprise tools
+4886,0,Full technical stack
+4888,1,Excel/reporting-focused
+4891,2,SQL + BI/enterprise tools
+4893,1,Excel/reporting-focused
+4895,2,SQL + BI/enterprise tools
+4897,2,SQL + BI/enterprise tools
+4904,1,Excel/reporting-focused
+4906,3,Python-first
+4908,3,Python-first
+4909,3,Python-first
+4910,1,Excel/reporting-focused
+4912,0,Full technical stack
+4913,1,Excel/reporting-focused
+4914,1,Excel/reporting-focused
+4916,1,Excel/reporting-focused
+4918,1,Excel/reporting-focused
+4919,2,SQL + BI/enterprise tools
+4921,2,SQL + BI/enterprise tools
+4922,1,Excel/reporting-focused
+4925,0,Full technical stack
+4926,2,SQL + BI/enterprise tools
+4930,0,Full technical stack
+4931,2,SQL + BI/enterprise tools
+4935,2,SQL + BI/enterprise tools
+4936,1,Excel/reporting-focused
+4937,0,Full technical stack
+4938,0,Full technical stack
+4939,1,Excel/reporting-focused
+4940,0,Full technical stack
+4941,1,Excel/reporting-focused
+4943,0,Full technical stack
+4944,3,Python-first
+4945,0,Full technical stack
+4947,3,Python-first
+4950,1,Excel/reporting-focused
+4951,2,SQL + BI/enterprise tools
+4953,0,Full technical stack
+4958,1,Excel/reporting-focused
+4960,1,Excel/reporting-focused
+4962,3,Python-first
+4963,0,Full technical stack
+4964,3,Python-first
+4965,0,Full technical stack
+4966,2,SQL + BI/enterprise tools
+4967,2,SQL + BI/enterprise tools
+4968,1,Excel/reporting-focused
+4970,2,SQL + BI/enterprise tools
+4972,2,SQL + BI/enterprise tools
+4974,0,Full technical stack
+4976,1,Excel/reporting-focused
+4977,0,Full technical stack
+4979,0,Full technical stack
+4980,3,Python-first
+4982,2,SQL + BI/enterprise tools
+4984,2,SQL + BI/enterprise tools
+4988,2,SQL + BI/enterprise tools
+4989,1,Excel/reporting-focused
+4990,2,SQL + BI/enterprise tools
+4992,0,Full technical stack
+4993,2,SQL + BI/enterprise tools
+4994,1,Excel/reporting-focused
+4996,3,Python-first
+4997,2,SQL + BI/enterprise tools
+4998,0,Full technical stack
+4999,1,Excel/reporting-focused
+5000,2,SQL + BI/enterprise tools
+5002,0,Full technical stack
+5005,3,Python-first
+5006,1,Excel/reporting-focused
+5007,0,Full technical stack
+5008,2,SQL + BI/enterprise tools
+5009,2,SQL + BI/enterprise tools
+5010,2,SQL + BI/enterprise tools
+5011,0,Full technical stack
+5015,3,Python-first
+5017,2,SQL + BI/enterprise tools
+5018,1,Excel/reporting-focused
+5021,3,Python-first
+5022,2,SQL + BI/enterprise tools
+5023,2,SQL + BI/enterprise tools
+5026,1,Excel/reporting-focused
+5029,1,Excel/reporting-focused
+5031,3,Python-first
+5033,3,Python-first
+5034,0,Full technical stack
+5035,1,Excel/reporting-focused
+5036,1,Excel/reporting-focused
+5037,3,Python-first
+5038,0,Full technical stack
+5040,2,SQL + BI/enterprise tools
+5041,0,Full technical stack
+5046,3,Python-first
+5047,0,Full technical stack
+5048,1,Excel/reporting-focused
+5049,1,Excel/reporting-focused
+5050,3,Python-first
+5052,0,Full technical stack
+5054,3,Python-first
+5055,1,Excel/reporting-focused
+5057,1,Excel/reporting-focused
+5059,1,Excel/reporting-focused
+5060,3,Python-first
+5061,1,Excel/reporting-focused
+5062,1,Excel/reporting-focused
+5063,0,Full technical stack
+5064,0,Full technical stack
+5066,1,Excel/reporting-focused
+5067,0,Full technical stack
+5068,0,Full technical stack
+5069,0,Full technical stack
+5071,1,Excel/reporting-focused
+5072,2,SQL + BI/enterprise tools
+5073,0,Full technical stack
+5074,2,SQL + BI/enterprise tools
+5076,2,SQL + BI/enterprise tools
+5077,2,SQL + BI/enterprise tools
+5078,1,Excel/reporting-focused
+5079,3,Python-first
+5080,2,SQL + BI/enterprise tools
+5081,1,Excel/reporting-focused
+5082,0,Full technical stack
+5083,2,SQL + BI/enterprise tools
+5087,1,Excel/reporting-focused
+5088,0,Full technical stack
+5091,0,Full technical stack
+5093,3,Python-first
+5096,2,SQL + BI/enterprise tools
+5097,1,Excel/reporting-focused
+5098,1,Excel/reporting-focused
+5101,2,SQL + BI/enterprise tools
+5102,1,Excel/reporting-focused
+5103,1,Excel/reporting-focused
+5104,2,SQL + BI/enterprise tools
+5107,3,Python-first
+5108,2,SQL + BI/enterprise tools
+5110,1,Excel/reporting-focused
+5112,2,SQL + BI/enterprise tools
+5113,2,SQL + BI/enterprise tools
+5117,0,Full technical stack
+5118,1,Excel/reporting-focused
+5119,1,Excel/reporting-focused
+5120,2,SQL + BI/enterprise tools
+5121,2,SQL + BI/enterprise tools
+5124,3,Python-first
+5125,3,Python-first
+5127,0,Full technical stack
+5128,3,Python-first
+5130,2,SQL + BI/enterprise tools
+5132,1,Excel/reporting-focused
+5133,2,SQL + BI/enterprise tools
+5134,0,Full technical stack
+5135,0,Full technical stack
+5136,3,Python-first
+5137,3,Python-first
+5138,1,Excel/reporting-focused
+5139,3,Python-first
+5140,1,Excel/reporting-focused
+5141,3,Python-first
+5142,1,Excel/reporting-focused
+5145,1,Excel/reporting-focused
+5146,3,Python-first
+5149,1,Excel/reporting-focused
+5150,1,Excel/reporting-focused
+5151,2,SQL + BI/enterprise tools
+5152,1,Excel/reporting-focused
+5153,2,SQL + BI/enterprise tools
+5154,1,Excel/reporting-focused
+5155,3,Python-first
+5156,3,Python-first
+5157,2,SQL + BI/enterprise tools
+5160,1,Excel/reporting-focused
+5161,2,SQL + BI/enterprise tools
+5162,3,Python-first
+5163,1,Excel/reporting-focused
+5164,0,Full technical stack
+5165,0,Full technical stack
+5166,2,SQL + BI/enterprise tools
+5167,2,SQL + BI/enterprise tools
+5172,3,Python-first
+5175,0,Full technical stack
+5177,0,Full technical stack
+5178,2,SQL + BI/enterprise tools
+5179,3,Python-first
+5180,2,SQL + BI/enterprise tools
+5181,1,Excel/reporting-focused
+5183,3,Python-first
+5186,1,Excel/reporting-focused
+5189,2,SQL + BI/enterprise tools
+5191,2,SQL + BI/enterprise tools
+5194,1,Excel/reporting-focused
+5195,3,Python-first
+5196,3,Python-first
+5200,1,Excel/reporting-focused
+5201,0,Full technical stack
+5202,2,SQL + BI/enterprise tools
+5203,1,Excel/reporting-focused
+5204,0,Full technical stack
+5207,3,Python-first
+5210,2,SQL + BI/enterprise tools
+5211,3,Python-first
+5212,3,Python-first
+5215,3,Python-first
+5219,0,Full technical stack
+5220,2,SQL + BI/enterprise tools
+5221,3,Python-first
+5223,2,SQL + BI/enterprise tools
+5227,1,Excel/reporting-focused
+5231,2,SQL + BI/enterprise tools
+5232,3,Python-first
+5233,0,Full technical stack
+5235,3,Python-first
+5236,3,Python-first
+5240,1,Excel/reporting-focused
+5244,2,SQL + BI/enterprise tools
+5245,3,Python-first
+5247,1,Excel/reporting-focused
+5250,0,Full technical stack
+5251,3,Python-first
+5252,0,Full technical stack
+5254,1,Excel/reporting-focused
+5255,1,Excel/reporting-focused
+5256,2,SQL + BI/enterprise tools
+5257,3,Python-first
+5258,2,SQL + BI/enterprise tools
+5259,3,Python-first
+5262,2,SQL + BI/enterprise tools
+5263,0,Full technical stack
+5264,0,Full technical stack
+5265,0,Full technical stack
+5266,2,SQL + BI/enterprise tools
+5269,2,SQL + BI/enterprise tools
+5270,1,Excel/reporting-focused
+5271,3,Python-first
+5272,2,SQL + BI/enterprise tools
+5273,0,Full technical stack
+5274,2,SQL + BI/enterprise tools
+5275,1,Excel/reporting-focused
+5276,0,Full technical stack
+5278,2,SQL + BI/enterprise tools
+5279,1,Excel/reporting-focused
+5281,2,SQL + BI/enterprise tools
+5282,0,Full technical stack
+5284,2,SQL + BI/enterprise tools
+5286,3,Python-first
+5287,2,SQL + BI/enterprise tools
+5288,0,Full technical stack
+5289,3,Python-first
+5291,1,Excel/reporting-focused
+5292,0,Full technical stack
+5294,1,Excel/reporting-focused
+5296,2,SQL + BI/enterprise tools
+5297,1,Excel/reporting-focused
+5298,3,Python-first
+5302,3,Python-first
+5304,1,Excel/reporting-focused
+5305,1,Excel/reporting-focused
+5306,3,Python-first
+5307,3,Python-first
+5308,2,SQL + BI/enterprise tools
+5309,2,SQL + BI/enterprise tools
+5310,1,Excel/reporting-focused
+5311,1,Excel/reporting-focused
+5312,2,SQL + BI/enterprise tools
+5314,1,Excel/reporting-focused
+5316,2,SQL + BI/enterprise tools
+5317,1,Excel/reporting-focused
+5318,1,Excel/reporting-focused
+5319,2,SQL + BI/enterprise tools
+5320,2,SQL + BI/enterprise tools
+5324,0,Full technical stack
+5327,0,Full technical stack
+5330,3,Python-first
+5331,3,Python-first
+5332,0,Full technical stack
+5333,1,Excel/reporting-focused
+5336,1,Excel/reporting-focused
+5340,2,SQL + BI/enterprise tools
+5341,0,Full technical stack
+5345,0,Full technical stack
+5347,1,Excel/reporting-focused
+5351,1,Excel/reporting-focused
+5352,3,Python-first
+5354,0,Full technical stack
+5355,0,Full technical stack
+5357,1,Excel/reporting-focused
+5358,2,SQL + BI/enterprise tools
+5362,2,SQL + BI/enterprise tools
+5366,3,Python-first
+5367,3,Python-first
+5368,0,Full technical stack
+5370,3,Python-first
+5372,1,Excel/reporting-focused
+5375,2,SQL + BI/enterprise tools
+5380,2,SQL + BI/enterprise tools
+5381,2,SQL + BI/enterprise tools
+5383,1,Excel/reporting-focused
+5385,0,Full technical stack
+5388,2,SQL + BI/enterprise tools
+5390,0,Full technical stack
+5391,1,Excel/reporting-focused
+5392,2,SQL + BI/enterprise tools
+5394,3,Python-first
+5395,1,Excel/reporting-focused
+5397,1,Excel/reporting-focused
+5398,1,Excel/reporting-focused
+5401,2,SQL + BI/enterprise tools
+5403,0,Full technical stack
+5404,1,Excel/reporting-focused
+5408,1,Excel/reporting-focused
+5409,0,Full technical stack
+5412,1,Excel/reporting-focused
+5414,0,Full technical stack
+5415,1,Excel/reporting-focused
+5419,2,SQL + BI/enterprise tools
+5423,3,Python-first
+5429,1,Excel/reporting-focused
+5431,1,Excel/reporting-focused
+5432,1,Excel/reporting-focused
+5433,3,Python-first
+5434,0,Full technical stack
+5436,3,Python-first
+5437,3,Python-first
+5440,2,SQL + BI/enterprise tools
+5441,2,SQL + BI/enterprise tools
+5442,1,Excel/reporting-focused
+5443,2,SQL + BI/enterprise tools
+5444,1,Excel/reporting-focused
+5450,0,Full technical stack
+5451,1,Excel/reporting-focused
+5453,3,Python-first
+5454,1,Excel/reporting-focused
+5455,2,SQL + BI/enterprise tools
+5456,3,Python-first
+5457,0,Full technical stack
+5458,1,Excel/reporting-focused
+5461,0,Full technical stack
+5462,2,SQL + BI/enterprise tools
+5465,2,SQL + BI/enterprise tools
+5468,1,Excel/reporting-focused
+5470,0,Full technical stack
+5474,1,Excel/reporting-focused
+5477,1,Excel/reporting-focused
+5479,1,Excel/reporting-focused
+5480,2,SQL + BI/enterprise tools
+5481,1,Excel/reporting-focused
+5485,0,Full technical stack
+5486,3,Python-first
+5489,0,Full technical stack
+5491,1,Excel/reporting-focused
+5492,3,Python-first
+5493,1,Excel/reporting-focused
+5494,2,SQL + BI/enterprise tools
+5495,1,Excel/reporting-focused
+5496,1,Excel/reporting-focused
+5497,3,Python-first
+5500,1,Excel/reporting-focused
+5502,0,Full technical stack
+5503,3,Python-first
+5504,1,Excel/reporting-focused
+5508,0,Full technical stack
+5509,2,SQL + BI/enterprise tools
+5510,3,Python-first
+5511,1,Excel/reporting-focused
+5513,0,Full technical stack
+5514,2,SQL + BI/enterprise tools
+5515,2,SQL + BI/enterprise tools
+5516,1,Excel/reporting-focused
+5519,0,Full technical stack
+5522,2,SQL + BI/enterprise tools
+5524,2,SQL + BI/enterprise tools
+5525,3,Python-first
+5526,1,Excel/reporting-focused
+5529,0,Full technical stack
+5530,3,Python-first
+5531,3,Python-first
+5532,2,SQL + BI/enterprise tools
+5535,0,Full technical stack
+5542,1,Excel/reporting-focused
+5544,2,SQL + BI/enterprise tools
+5546,1,Excel/reporting-focused
+5547,3,Python-first
+5548,0,Full technical stack
+5549,3,Python-first
+5550,0,Full technical stack
+5551,1,Excel/reporting-focused
+5552,3,Python-first
+5553,2,SQL + BI/enterprise tools
+5556,3,Python-first
+5557,1,Excel/reporting-focused
+5560,1,Excel/reporting-focused
+5561,2,SQL + BI/enterprise tools
+5562,1,Excel/reporting-focused
+5564,0,Full technical stack
+5565,2,SQL + BI/enterprise tools
+5566,3,Python-first
+5567,2,SQL + BI/enterprise tools
+5568,1,Excel/reporting-focused
+5569,0,Full technical stack
+5571,3,Python-first
+5572,3,Python-first
+5574,1,Excel/reporting-focused
+5575,0,Full technical stack
+5577,0,Full technical stack
+5580,3,Python-first
+5583,1,Excel/reporting-focused
+5584,1,Excel/reporting-focused
+5590,1,Excel/reporting-focused
+5592,3,Python-first
+5594,0,Full technical stack
+5595,2,SQL + BI/enterprise tools
+5597,2,SQL + BI/enterprise tools
+5599,2,SQL + BI/enterprise tools
+5600,3,Python-first
+5602,2,SQL + BI/enterprise tools
+5603,0,Full technical stack
+5604,1,Excel/reporting-focused
+5606,3,Python-first
+5608,0,Full technical stack
+5609,1,Excel/reporting-focused
+5613,2,SQL + BI/enterprise tools
+5615,3,Python-first
+5616,2,SQL + BI/enterprise tools
+5617,2,SQL + BI/enterprise tools
+5619,1,Excel/reporting-focused
+5620,2,SQL + BI/enterprise tools
+5621,3,Python-first
+5622,1,Excel/reporting-focused
+5623,1,Excel/reporting-focused
+5625,2,SQL + BI/enterprise tools
+5628,2,SQL + BI/enterprise tools
+5629,3,Python-first
+5631,1,Excel/reporting-focused
+5632,3,Python-first
+5634,0,Full technical stack
+5635,0,Full technical stack
+5636,3,Python-first
+5637,1,Excel/reporting-focused
+5638,2,SQL + BI/enterprise tools
+5639,0,Full technical stack
+5641,3,Python-first
+5642,2,SQL + BI/enterprise tools
+5644,0,Full technical stack
+5647,0,Full technical stack
+5650,2,SQL + BI/enterprise tools
+5651,0,Full technical stack
+5653,2,SQL + BI/enterprise tools
+5654,2,SQL + BI/enterprise tools
+5655,3,Python-first
+5656,3,Python-first
+5657,1,Excel/reporting-focused
+5658,2,SQL + BI/enterprise tools
+5659,1,Excel/reporting-focused
+5662,1,Excel/reporting-focused
+5665,3,Python-first
+5666,1,Excel/reporting-focused
+5667,3,Python-first
+5668,0,Full technical stack
+5672,1,Excel/reporting-focused
+5674,1,Excel/reporting-focused
+5675,3,Python-first
+5676,3,Python-first
+5679,1,Excel/reporting-focused
+5681,2,SQL + BI/enterprise tools
+5683,3,Python-first
+5684,1,Excel/reporting-focused
+5686,1,Excel/reporting-focused
+5687,3,Python-first
+5688,1,Excel/reporting-focused
+5689,2,SQL + BI/enterprise tools
+5690,1,Excel/reporting-focused
+5691,3,Python-first
+5692,2,SQL + BI/enterprise tools
+5693,2,SQL + BI/enterprise tools
+5695,1,Excel/reporting-focused
+5697,3,Python-first
+5699,1,Excel/reporting-focused
+5703,3,Python-first
+5704,0,Full technical stack
+5706,2,SQL + BI/enterprise tools
+5710,2,SQL + BI/enterprise tools
+5714,3,Python-first
+5715,0,Full technical stack
+5716,2,SQL + BI/enterprise tools
+5717,1,Excel/reporting-focused
+5719,1,Excel/reporting-focused
+5722,3,Python-first
+5723,3,Python-first
+5724,3,Python-first
+5725,0,Full technical stack
+5726,3,Python-first
+5727,0,Full technical stack
+5729,2,SQL + BI/enterprise tools
+5730,3,Python-first
+5731,2,SQL + BI/enterprise tools
+5732,2,SQL + BI/enterprise tools
+5735,2,SQL + BI/enterprise tools
+5738,1,Excel/reporting-focused
+5741,3,Python-first
+5744,2,SQL + BI/enterprise tools
+5745,0,Full technical stack
+5746,2,SQL + BI/enterprise tools
+5747,3,Python-first
+5748,2,SQL + BI/enterprise tools
+5749,1,Excel/reporting-focused
+5750,1,Excel/reporting-focused
+5753,0,Full technical stack
+5754,0,Full technical stack
+5756,3,Python-first
+5757,2,SQL + BI/enterprise tools
+5758,2,SQL + BI/enterprise tools
+5760,1,Excel/reporting-focused
+5762,2,SQL + BI/enterprise tools
+5764,2,SQL + BI/enterprise tools
+5765,2,SQL + BI/enterprise tools
+5766,0,Full technical stack
+5770,1,Excel/reporting-focused
+5772,0,Full technical stack
+5774,1,Excel/reporting-focused
+5775,2,SQL + BI/enterprise tools
+5776,0,Full technical stack
+5777,1,Excel/reporting-focused
+5778,3,Python-first
+5779,1,Excel/reporting-focused
+5781,0,Full technical stack
+5787,3,Python-first
+5788,3,Python-first
+5792,0,Full technical stack
+5793,3,Python-first
+5794,1,Excel/reporting-focused
+5798,2,SQL + BI/enterprise tools
+5799,3,Python-first
+5802,3,Python-first
+5810,1,Excel/reporting-focused
+5812,1,Excel/reporting-focused
+5813,2,SQL + BI/enterprise tools
+5816,0,Full technical stack
+5817,3,Python-first
+5818,2,SQL + BI/enterprise tools
+5822,1,Excel/reporting-focused
+5823,3,Python-first
+5828,3,Python-first
+5830,0,Full technical stack
+5831,0,Full technical stack
+5833,3,Python-first
+5834,0,Full technical stack
+5835,2,SQL + BI/enterprise tools
+5837,2,SQL + BI/enterprise tools
+5838,0,Full technical stack
+5840,3,Python-first
+5841,1,Excel/reporting-focused
+5842,1,Excel/reporting-focused
+5843,2,SQL + BI/enterprise tools
+5846,3,Python-first
+5848,1,Excel/reporting-focused
+5849,2,SQL + BI/enterprise tools
+5850,3,Python-first
+5853,2,SQL + BI/enterprise tools
+5855,1,Excel/reporting-focused
+5856,3,Python-first
+5858,3,Python-first
+5860,1,Excel/reporting-focused
+5861,3,Python-first
+5863,1,Excel/reporting-focused
+5864,0,Full technical stack
+5868,2,SQL + BI/enterprise tools
+5869,0,Full technical stack
+5871,2,SQL + BI/enterprise tools
+5872,2,SQL + BI/enterprise tools
+5874,3,Python-first
+5879,0,Full technical stack
+5880,1,Excel/reporting-focused
+5882,3,Python-first
+5884,3,Python-first
+5885,2,SQL + BI/enterprise tools
+5892,1,Excel/reporting-focused
+5893,2,SQL + BI/enterprise tools
+5894,3,Python-first
+5895,0,Full technical stack
+5896,2,SQL + BI/enterprise tools
+5897,3,Python-first
+5898,0,Full technical stack
+5901,2,SQL + BI/enterprise tools
+5902,0,Full technical stack
+5903,1,Excel/reporting-focused
+5904,2,SQL + BI/enterprise tools
+5905,2,SQL + BI/enterprise tools
+5906,1,Excel/reporting-focused
+5907,1,Excel/reporting-focused
+5909,2,SQL + BI/enterprise tools
+5911,2,SQL + BI/enterprise tools
+5912,3,Python-first
+5913,2,SQL + BI/enterprise tools
+5914,2,SQL + BI/enterprise tools
+5916,2,SQL + BI/enterprise tools
+5918,3,Python-first
+5919,1,Excel/reporting-focused
+5921,2,SQL + BI/enterprise tools
+5922,2,SQL + BI/enterprise tools
+5924,1,Excel/reporting-focused
+5926,1,Excel/reporting-focused
+5927,3,Python-first
+5928,0,Full technical stack
+5930,3,Python-first
+5931,3,Python-first
+5935,1,Excel/reporting-focused
+5938,2,SQL + BI/enterprise tools
+5939,2,SQL + BI/enterprise tools
+5940,3,Python-first
+5942,2,SQL + BI/enterprise tools
+5943,0,Full technical stack
+5947,0,Full technical stack
+5950,0,Full technical stack
+5952,2,SQL + BI/enterprise tools
+5954,3,Python-first
+5955,0,Full technical stack
+5957,1,Excel/reporting-focused
+5959,2,SQL + BI/enterprise tools
+5961,1,Excel/reporting-focused
+5963,1,Excel/reporting-focused
+5964,1,Excel/reporting-focused
+5966,2,SQL + BI/enterprise tools
+5967,2,SQL + BI/enterprise tools
+5969,1,Excel/reporting-focused
+5970,2,SQL + BI/enterprise tools
+5973,2,SQL + BI/enterprise tools
+5974,2,SQL + BI/enterprise tools
+5976,2,SQL + BI/enterprise tools
+5978,1,Excel/reporting-focused
+5980,2,SQL + BI/enterprise tools
+5981,3,Python-first
+5982,3,Python-first
+5983,2,SQL + BI/enterprise tools
+5985,3,Python-first
+5986,1,Excel/reporting-focused
+5987,3,Python-first
+5988,2,SQL + BI/enterprise tools
+5989,0,Full technical stack
+5990,2,SQL + BI/enterprise tools
+5994,0,Full technical stack
+5997,1,Excel/reporting-focused
+5999,1,Excel/reporting-focused
+6000,3,Python-first
+6003,3,Python-first
+6004,1,Excel/reporting-focused
+6005,3,Python-first
+6006,3,Python-first
+6007,2,SQL + BI/enterprise tools
+6009,1,Excel/reporting-focused
+6010,2,SQL + BI/enterprise tools
+6012,0,Full technical stack
+6014,2,SQL + BI/enterprise tools
+6016,3,Python-first
+6017,0,Full technical stack
+6019,3,Python-first
+6021,3,Python-first
+6025,0,Full technical stack
+6026,1,Excel/reporting-focused
+6027,1,Excel/reporting-focused
+6030,1,Excel/reporting-focused
+6031,2,SQL + BI/enterprise tools
+6032,0,Full technical stack
+6037,0,Full technical stack
+6038,2,SQL + BI/enterprise tools
+6039,1,Excel/reporting-focused
+6040,1,Excel/reporting-focused
+6041,2,SQL + BI/enterprise tools
+6042,2,SQL + BI/enterprise tools
+6043,1,Excel/reporting-focused
+6044,1,Excel/reporting-focused
+6047,0,Full technical stack
+6050,2,SQL + BI/enterprise tools
+6051,0,Full technical stack
+6053,1,Excel/reporting-focused
+6054,2,SQL + BI/enterprise tools
+6062,1,Excel/reporting-focused
+6063,3,Python-first
+6065,0,Full technical stack
+6066,1,Excel/reporting-focused
+6067,0,Full technical stack
+6068,1,Excel/reporting-focused
+6073,0,Full technical stack
+6074,0,Full technical stack
+6081,2,SQL + BI/enterprise tools
+6083,2,SQL + BI/enterprise tools
+6084,2,SQL + BI/enterprise tools
+6087,3,Python-first
+6088,0,Full technical stack
+6094,1,Excel/reporting-focused
+6095,0,Full technical stack
+6096,0,Full technical stack
+6097,1,Excel/reporting-focused
+6098,0,Full technical stack
+6099,2,SQL + BI/enterprise tools
+6100,0,Full technical stack
+6101,3,Python-first
+6102,0,Full technical stack
+6105,1,Excel/reporting-focused
+6108,2,SQL + BI/enterprise tools
+6111,1,Excel/reporting-focused
+6113,0,Full technical stack
+6114,1,Excel/reporting-focused
+6115,3,Python-first
+6116,1,Excel/reporting-focused
+6117,1,Excel/reporting-focused
+6119,0,Full technical stack
+6120,1,Excel/reporting-focused
+6122,1,Excel/reporting-focused
+6123,2,SQL + BI/enterprise tools
+6129,3,Python-first
+6132,0,Full technical stack
+6133,2,SQL + BI/enterprise tools
+6135,1,Excel/reporting-focused
+6138,2,SQL + BI/enterprise tools
+6142,1,Excel/reporting-focused
+6149,0,Full technical stack
+6152,1,Excel/reporting-focused
+6154,2,SQL + BI/enterprise tools
+6159,3,Python-first
+6161,3,Python-first
+6163,2,SQL + BI/enterprise tools
+6165,3,Python-first
+6166,3,Python-first
+6167,0,Full technical stack
+6168,0,Full technical stack
+6169,0,Full technical stack
+6170,1,Excel/reporting-focused
+6171,3,Python-first
+6174,2,SQL + BI/enterprise tools
+6175,0,Full technical stack
+6179,0,Full technical stack
+6181,1,Excel/reporting-focused
+6182,0,Full technical stack
+6183,0,Full technical stack
+6189,2,SQL + BI/enterprise tools
+6198,1,Excel/reporting-focused
+6201,2,SQL + BI/enterprise tools
+6205,1,Excel/reporting-focused
+6207,2,SQL + BI/enterprise tools
+6211,3,Python-first
+6215,2,SQL + BI/enterprise tools
+6216,3,Python-first
+6225,2,SQL + BI/enterprise tools
+6226,3,Python-first
+6228,3,Python-first
+6232,3,Python-first
+6233,2,SQL + BI/enterprise tools
+6236,3,Python-first
+6240,2,SQL + BI/enterprise tools
+6241,1,Excel/reporting-focused
+6244,1,Excel/reporting-focused
+6247,2,SQL + BI/enterprise tools
+6251,3,Python-first
+6255,0,Full technical stack
+6258,1,Excel/reporting-focused
+6261,0,Full technical stack
+6262,3,Python-first
+6263,1,Excel/reporting-focused
+6267,1,Excel/reporting-focused
+6269,2,SQL + BI/enterprise tools
+6272,1,Excel/reporting-focused
+6273,1,Excel/reporting-focused
+6274,3,Python-first
+6278,0,Full technical stack
+6279,2,SQL + BI/enterprise tools
+6280,3,Python-first
+6282,2,SQL + BI/enterprise tools
+6284,2,SQL + BI/enterprise tools
+6285,2,SQL + BI/enterprise tools
+6286,0,Full technical stack
+6290,3,Python-first
+6291,3,Python-first
+6294,3,Python-first
+6296,0,Full technical stack
+6300,2,SQL + BI/enterprise tools
+6301,3,Python-first
+6304,3,Python-first
+6305,0,Full technical stack
+6313,2,SQL + BI/enterprise tools
+6314,0,Full technical stack
+6320,1,Excel/reporting-focused
+6325,3,Python-first
+6327,2,SQL + BI/enterprise tools
+6329,3,Python-first
+6332,3,Python-first
+6334,3,Python-first
+6336,1,Excel/reporting-focused
+6340,2,SQL + BI/enterprise tools
+6342,3,Python-first
+6344,1,Excel/reporting-focused
+6345,0,Full technical stack
+6347,1,Excel/reporting-focused
+6349,1,Excel/reporting-focused
+6351,3,Python-first
+6354,3,Python-first
+6355,0,Full technical stack
+6357,1,Excel/reporting-focused
+6360,0,Full technical stack
+6361,3,Python-first
+6362,3,Python-first
+6363,2,SQL + BI/enterprise tools
+6364,0,Full technical stack
+6367,2,SQL + BI/enterprise tools
+6369,2,SQL + BI/enterprise tools
+6371,3,Python-first
+6373,2,SQL + BI/enterprise tools
+6375,2,SQL + BI/enterprise tools
+6377,0,Full technical stack
+6378,1,Excel/reporting-focused
+6379,3,Python-first
+6383,1,Excel/reporting-focused
+6384,1,Excel/reporting-focused
+6387,1,Excel/reporting-focused
+6388,1,Excel/reporting-focused
+6389,3,Python-first
+6391,1,Excel/reporting-focused
+6395,2,SQL + BI/enterprise tools
+6396,0,Full technical stack
+6398,2,SQL + BI/enterprise tools
+6399,1,Excel/reporting-focused
+6400,2,SQL + BI/enterprise tools
+6401,2,SQL + BI/enterprise tools
+6402,1,Excel/reporting-focused
+6403,3,Python-first
+6405,2,SQL + BI/enterprise tools
+6407,3,Python-first
+6409,1,Excel/reporting-focused
+6413,2,SQL + BI/enterprise tools
+6414,0,Full technical stack
+6419,2,SQL + BI/enterprise tools
+6421,0,Full technical stack
+6423,0,Full technical stack
+6424,2,SQL + BI/enterprise tools
+6426,3,Python-first
+6427,0,Full technical stack
+6428,1,Excel/reporting-focused
+6430,2,SQL + BI/enterprise tools
+6431,2,SQL + BI/enterprise tools
+6433,3,Python-first
+6434,0,Full technical stack
+6435,2,SQL + BI/enterprise tools
+6439,2,SQL + BI/enterprise tools
+6440,2,SQL + BI/enterprise tools
+6441,1,Excel/reporting-focused
+6442,1,Excel/reporting-focused
+6444,1,Excel/reporting-focused
+6447,0,Full technical stack
+6448,2,SQL + BI/enterprise tools
+6450,2,SQL + BI/enterprise tools
+6452,0,Full technical stack
+6455,2,SQL + BI/enterprise tools
+6456,1,Excel/reporting-focused
+6458,0,Full technical stack
+6469,0,Full technical stack
+6470,1,Excel/reporting-focused
+6471,2,SQL + BI/enterprise tools
+6476,2,SQL + BI/enterprise tools
+6478,1,Excel/reporting-focused
+6480,1,Excel/reporting-focused
+6481,2,SQL + BI/enterprise tools
+6483,0,Full technical stack
+6485,2,SQL + BI/enterprise tools
+6488,1,Excel/reporting-focused
+6489,1,Excel/reporting-focused
+6494,0,Full technical stack
+6495,1,Excel/reporting-focused
+6496,3,Python-first
+6497,1,Excel/reporting-focused
+6498,1,Excel/reporting-focused
+6501,2,SQL + BI/enterprise tools
+6503,3,Python-first
+6504,0,Full technical stack
+6506,1,Excel/reporting-focused
+6507,2,SQL + BI/enterprise tools
+6515,1,Excel/reporting-focused
+6516,2,SQL + BI/enterprise tools
+6521,3,Python-first
+6522,0,Full technical stack
+6523,2,SQL + BI/enterprise tools
+6524,0,Full technical stack
+6525,1,Excel/reporting-focused
+6528,2,SQL + BI/enterprise tools
+6529,1,Excel/reporting-focused
+6532,1,Excel/reporting-focused
+6533,2,SQL + BI/enterprise tools
+6538,2,SQL + BI/enterprise tools
+6539,1,Excel/reporting-focused
+6540,2,SQL + BI/enterprise tools
+6543,2,SQL + BI/enterprise tools
+6544,2,SQL + BI/enterprise tools
+6546,0,Full technical stack
+6550,1,Excel/reporting-focused
+6551,0,Full technical stack
+6553,0,Full technical stack
+6554,3,Python-first
+6557,3,Python-first
+6560,2,SQL + BI/enterprise tools
+6561,1,Excel/reporting-focused
+6563,3,Python-first
+6565,0,Full technical stack
+6567,2,SQL + BI/enterprise tools
+6568,3,Python-first
+6569,2,SQL + BI/enterprise tools
+6572,2,SQL + BI/enterprise tools
+6574,2,SQL + BI/enterprise tools
+6576,3,Python-first
+6578,2,SQL + BI/enterprise tools
+6582,1,Excel/reporting-focused
+6589,2,SQL + BI/enterprise tools
+6591,1,Excel/reporting-focused
+6592,2,SQL + BI/enterprise tools
+6593,0,Full technical stack
+6594,1,Excel/reporting-focused
+6595,0,Full technical stack
+6597,2,SQL + BI/enterprise tools
+6599,1,Excel/reporting-focused
+6600,2,SQL + BI/enterprise tools
+6603,0,Full technical stack
+6604,1,Excel/reporting-focused
+6605,0,Full technical stack
+6606,1,Excel/reporting-focused
+6609,3,Python-first
+6611,1,Excel/reporting-focused
+6615,2,SQL + BI/enterprise tools
+6616,3,Python-first
+6618,0,Full technical stack
+6620,1,Excel/reporting-focused
+6621,1,Excel/reporting-focused
+6622,3,Python-first
+6625,1,Excel/reporting-focused
+6630,0,Full technical stack
+6634,3,Python-first
+6637,1,Excel/reporting-focused
+6639,1,Excel/reporting-focused
+6640,2,SQL + BI/enterprise tools
+6642,3,Python-first
+6643,2,SQL + BI/enterprise tools
+6644,2,SQL + BI/enterprise tools
+6646,3,Python-first
+6647,3,Python-first
+6649,1,Excel/reporting-focused
+6650,1,Excel/reporting-focused
+6651,2,SQL + BI/enterprise tools
+6652,3,Python-first
+6653,2,SQL + BI/enterprise tools
+6655,2,SQL + BI/enterprise tools
+6657,0,Full technical stack
+6658,0,Full technical stack
+6659,0,Full technical stack
+6660,3,Python-first
+6662,1,Excel/reporting-focused
+6663,2,SQL + BI/enterprise tools
+6665,1,Excel/reporting-focused
+6669,2,SQL + BI/enterprise tools
+6671,3,Python-first
+6673,2,SQL + BI/enterprise tools
+6674,0,Full technical stack
+6676,1,Excel/reporting-focused
+6677,1,Excel/reporting-focused
+6679,2,SQL + BI/enterprise tools
+6681,1,Excel/reporting-focused
+6683,2,SQL + BI/enterprise tools
+6685,2,SQL + BI/enterprise tools
+6689,1,Excel/reporting-focused
+6691,0,Full technical stack
+6693,3,Python-first
+6696,0,Full technical stack
+6697,1,Excel/reporting-focused
+6698,1,Excel/reporting-focused
+6699,3,Python-first
+6701,0,Full technical stack
+6704,3,Python-first
+6705,1,Excel/reporting-focused
+6706,0,Full technical stack
+6707,1,Excel/reporting-focused
+6708,1,Excel/reporting-focused
+6711,1,Excel/reporting-focused
+6712,3,Python-first
+6713,1,Excel/reporting-focused
+6715,3,Python-first
+6716,2,SQL + BI/enterprise tools
+6719,0,Full technical stack
+6720,3,Python-first
+6722,2,SQL + BI/enterprise tools
+6724,3,Python-first
+6725,3,Python-first
+6730,3,Python-first
+6733,2,SQL + BI/enterprise tools
+6734,0,Full technical stack
+6736,0,Full technical stack
+6739,2,SQL + BI/enterprise tools
+6742,0,Full technical stack
+6743,3,Python-first
+6745,1,Excel/reporting-focused
+6749,2,SQL + BI/enterprise tools
+6750,1,Excel/reporting-focused
+6752,0,Full technical stack
+6757,0,Full technical stack
+6760,1,Excel/reporting-focused
+6761,2,SQL + BI/enterprise tools
+6762,1,Excel/reporting-focused
+6764,0,Full technical stack
+6767,0,Full technical stack
+6770,2,SQL + BI/enterprise tools
+6772,0,Full technical stack
+6773,0,Full technical stack
+6774,2,SQL + BI/enterprise tools
+6775,3,Python-first
+6776,1,Excel/reporting-focused
+6777,0,Full technical stack
+6778,2,SQL + BI/enterprise tools
+6779,2,SQL + BI/enterprise tools
+6781,0,Full technical stack
+6784,1,Excel/reporting-focused
+6786,3,Python-first
+6787,3,Python-first
+6790,3,Python-first
+6791,1,Excel/reporting-focused
+6794,2,SQL + BI/enterprise tools
+6797,0,Full technical stack
+6798,2,SQL + BI/enterprise tools
+6800,2,SQL + BI/enterprise tools
+6803,2,SQL + BI/enterprise tools
+6805,0,Full technical stack
+6807,3,Python-first
+6810,1,Excel/reporting-focused
+6813,2,SQL + BI/enterprise tools
+6814,3,Python-first
+6815,1,Excel/reporting-focused
+6819,1,Excel/reporting-focused
+6823,1,Excel/reporting-focused
+6824,3,Python-first
+6825,1,Excel/reporting-focused
+6826,2,SQL + BI/enterprise tools
+6827,2,SQL + BI/enterprise tools
+6828,2,SQL + BI/enterprise tools
+6830,1,Excel/reporting-focused
+6836,2,SQL + BI/enterprise tools
+6837,3,Python-first
+6840,1,Excel/reporting-focused
+6841,1,Excel/reporting-focused
+6844,2,SQL + BI/enterprise tools
+6845,1,Excel/reporting-focused
+6848,1,Excel/reporting-focused
+6849,1,Excel/reporting-focused
+6850,2,SQL + BI/enterprise tools
+6851,3,Python-first
+6852,1,Excel/reporting-focused
+6853,2,SQL + BI/enterprise tools
+6855,1,Excel/reporting-focused
+6857,2,SQL + BI/enterprise tools
+6858,2,SQL + BI/enterprise tools
+6861,2,SQL + BI/enterprise tools
+6862,2,SQL + BI/enterprise tools
+6863,3,Python-first
+6864,3,Python-first
+6865,1,Excel/reporting-focused
+6866,3,Python-first
+6870,0,Full technical stack
+6871,1,Excel/reporting-focused
+6872,3,Python-first
+6874,0,Full technical stack
+6880,2,SQL + BI/enterprise tools
+6881,3,Python-first
+6882,0,Full technical stack
+6884,0,Full technical stack
+6885,2,SQL + BI/enterprise tools
+6886,3,Python-first
+6887,0,Full technical stack
+6888,0,Full technical stack
+6890,0,Full technical stack
+6893,0,Full technical stack
+6894,1,Excel/reporting-focused
+6895,1,Excel/reporting-focused
+6896,2,SQL + BI/enterprise tools
+6897,1,Excel/reporting-focused
+6900,3,Python-first
+6901,0,Full technical stack
+6902,1,Excel/reporting-focused
+6905,2,SQL + BI/enterprise tools
+6908,0,Full technical stack
+6910,1,Excel/reporting-focused
+6912,3,Python-first
+6915,3,Python-first
+6916,2,SQL + BI/enterprise tools
+6918,3,Python-first
+6920,3,Python-first
+6921,3,Python-first
+6922,2,SQL + BI/enterprise tools
+6923,0,Full technical stack
+6924,1,Excel/reporting-focused
+6925,1,Excel/reporting-focused
+6927,0,Full technical stack
+6929,2,SQL + BI/enterprise tools
+6930,3,Python-first
+6934,0,Full technical stack
+6935,3,Python-first
+6936,2,SQL + BI/enterprise tools
+6937,1,Excel/reporting-focused
+6939,3,Python-first
+6940,3,Python-first
+6941,2,SQL + BI/enterprise tools
+6942,2,SQL + BI/enterprise tools
+6943,2,SQL + BI/enterprise tools
+6944,2,SQL + BI/enterprise tools
+6946,2,SQL + BI/enterprise tools
+6947,1,Excel/reporting-focused
+6948,3,Python-first
+6954,1,Excel/reporting-focused
+6959,0,Full technical stack
+6960,0,Full technical stack
+6961,2,SQL + BI/enterprise tools
+6963,3,Python-first
+6965,3,Python-first
+6966,3,Python-first
+6967,0,Full technical stack
+6969,3,Python-first
+6971,2,SQL + BI/enterprise tools
+6972,1,Excel/reporting-focused
+6974,1,Excel/reporting-focused
+6975,0,Full technical stack
+6976,2,SQL + BI/enterprise tools
+6977,0,Full technical stack
+6981,0,Full technical stack
+6982,1,Excel/reporting-focused
+6983,1,Excel/reporting-focused
+6985,1,Excel/reporting-focused
+6990,2,SQL + BI/enterprise tools
+6991,2,SQL + BI/enterprise tools
+6994,0,Full technical stack
+6997,2,SQL + BI/enterprise tools
+6998,2,SQL + BI/enterprise tools
+7000,3,Python-first
+7002,0,Full technical stack
+7004,0,Full technical stack
+7005,0,Full technical stack
+7007,2,SQL + BI/enterprise tools
+7008,2,SQL + BI/enterprise tools
+7009,0,Full technical stack
+7011,0,Full technical stack
+7013,0,Full technical stack
+7014,2,SQL + BI/enterprise tools
+7018,3,Python-first
+7019,2,SQL + BI/enterprise tools
+7020,1,Excel/reporting-focused
+7021,1,Excel/reporting-focused
+7022,0,Full technical stack
+7023,2,SQL + BI/enterprise tools
+7024,1,Excel/reporting-focused
+7026,3,Python-first
+7030,1,Excel/reporting-focused
+7032,2,SQL + BI/enterprise tools
+7033,2,SQL + BI/enterprise tools
+7035,1,Excel/reporting-focused
+7037,2,SQL + BI/enterprise tools
+7038,1,Excel/reporting-focused
+7039,0,Full technical stack
+7042,2,SQL + BI/enterprise tools
+7044,0,Full technical stack
+7045,1,Excel/reporting-focused
+7046,1,Excel/reporting-focused
+7047,3,Python-first
+7048,0,Full technical stack
+7050,1,Excel/reporting-focused
+7051,2,SQL + BI/enterprise tools
+7052,3,Python-first
+7054,2,SQL + BI/enterprise tools
+7055,1,Excel/reporting-focused
+7056,3,Python-first
+7058,0,Full technical stack
+7059,1,Excel/reporting-focused
+7061,0,Full technical stack
+7064,1,Excel/reporting-focused
+7066,1,Excel/reporting-focused
+7067,2,SQL + BI/enterprise tools
+7069,2,SQL + BI/enterprise tools
+7070,3,Python-first
+7071,1,Excel/reporting-focused
+7077,3,Python-first
+7079,0,Full technical stack
+7082,0,Full technical stack
+7084,2,SQL + BI/enterprise tools
+7086,2,SQL + BI/enterprise tools
+7087,0,Full technical stack
+7089,0,Full technical stack
+7090,0,Full technical stack
+7092,2,SQL + BI/enterprise tools
+7095,1,Excel/reporting-focused
+7096,1,Excel/reporting-focused
+7100,0,Full technical stack
+7103,1,Excel/reporting-focused
+7106,2,SQL + BI/enterprise tools
+7107,1,Excel/reporting-focused
+7110,0,Full technical stack
+7111,1,Excel/reporting-focused
+7112,1,Excel/reporting-focused
+7114,0,Full technical stack
+7117,1,Excel/reporting-focused
+7119,2,SQL + BI/enterprise tools
+7120,0,Full technical stack
+7121,2,SQL + BI/enterprise tools
+7123,2,SQL + BI/enterprise tools
+7126,1,Excel/reporting-focused
+7128,1,Excel/reporting-focused
+7129,3,Python-first
+7130,3,Python-first
+7132,1,Excel/reporting-focused
+7133,2,SQL + BI/enterprise tools
+7134,0,Full technical stack
+7137,1,Excel/reporting-focused
+7138,2,SQL + BI/enterprise tools
+7139,0,Full technical stack
+7143,0,Full technical stack
+7144,1,Excel/reporting-focused
+7145,3,Python-first
+7146,1,Excel/reporting-focused
+7147,2,SQL + BI/enterprise tools
+7149,1,Excel/reporting-focused
+7153,3,Python-first
+7156,1,Excel/reporting-focused
+7160,3,Python-first
+7162,1,Excel/reporting-focused
+7164,2,SQL + BI/enterprise tools
+7165,0,Full technical stack
+7166,2,SQL + BI/enterprise tools
+7169,1,Excel/reporting-focused
+7172,0,Full technical stack
+7173,1,Excel/reporting-focused
+7175,2,SQL + BI/enterprise tools
+7176,3,Python-first
+7177,2,SQL + BI/enterprise tools
+7179,1,Excel/reporting-focused
+7180,2,SQL + BI/enterprise tools
+7181,2,SQL + BI/enterprise tools
+7182,2,SQL + BI/enterprise tools
+7183,3,Python-first
+7184,3,Python-first
+7188,0,Full technical stack
+7191,3,Python-first
+7192,1,Excel/reporting-focused
+7193,3,Python-first
+7194,1,Excel/reporting-focused
+7196,3,Python-first
+7200,3,Python-first
+7201,0,Full technical stack
+7203,2,SQL + BI/enterprise tools
+7204,3,Python-first
+7205,2,SQL + BI/enterprise tools
+7207,2,SQL + BI/enterprise tools
+7208,3,Python-first
+7210,3,Python-first
+7212,2,SQL + BI/enterprise tools
+7215,2,SQL + BI/enterprise tools
+7216,0,Full technical stack
+7220,2,SQL + BI/enterprise tools
+7223,2,SQL + BI/enterprise tools
+7226,1,Excel/reporting-focused
+7234,0,Full technical stack
+7236,1,Excel/reporting-focused
+7239,2,SQL + BI/enterprise tools
+7241,0,Full technical stack
+7242,2,SQL + BI/enterprise tools
+7243,1,Excel/reporting-focused
+7245,2,SQL + BI/enterprise tools
+7246,0,Full technical stack
+7247,2,SQL + BI/enterprise tools
+7256,0,Full technical stack
+7257,1,Excel/reporting-focused
+7258,3,Python-first
+7259,1,Excel/reporting-focused
+7261,3,Python-first
+7264,2,SQL + BI/enterprise tools
+7265,3,Python-first
+7269,2,SQL + BI/enterprise tools
+7270,0,Full technical stack
+7272,1,Excel/reporting-focused
+7273,1,Excel/reporting-focused
+7274,0,Full technical stack
+7275,1,Excel/reporting-focused
+7276,3,Python-first
+7278,2,SQL + BI/enterprise tools
+7281,1,Excel/reporting-focused
+7283,2,SQL + BI/enterprise tools
+7285,1,Excel/reporting-focused
+7286,0,Full technical stack
+7287,2,SQL + BI/enterprise tools
+7292,1,Excel/reporting-focused
+7293,2,SQL + BI/enterprise tools
+7295,0,Full technical stack
+7296,0,Full technical stack
+7297,2,SQL + BI/enterprise tools
+7298,1,Excel/reporting-focused
+7299,3,Python-first
+7300,3,Python-first
+7301,1,Excel/reporting-focused
+7302,0,Full technical stack
+7303,1,Excel/reporting-focused
+7304,2,SQL + BI/enterprise tools
+7309,2,SQL + BI/enterprise tools
+7320,2,SQL + BI/enterprise tools
+7321,2,SQL + BI/enterprise tools
+7327,2,SQL + BI/enterprise tools
+7328,1,Excel/reporting-focused
+7329,0,Full technical stack
